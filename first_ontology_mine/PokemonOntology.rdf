@@ -1,0 +1,800 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/"
+     xml:base="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:sb="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/">
+        <owl:versionIRI rdf:resource="urn:absolute:0.0.1"/>
+        <dc:creator>Sujit Bhatta</dc:creator>
+        <dc:description>This is ontology about Pokemon.</dc:description>
+        <dc:title xml:lang="en">pokèmon</dc:title>
+        <rdfs:label>pokèmon</rdfs:label>
+        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2.0</owl:versionInfo>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/creator -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/description -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/description"/>
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/title -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/title"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/belongs_to_generation -->
+
+    <owl:ObjectProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/belongs_to_generation">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+        <rdfs:range rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Generation"/>
+        <rdfs:label xml:lang="en">belongs to generation</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/evolvesFrom -->
+
+    <owl:ObjectProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/evolvesFrom">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+        <rdfs:range rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+        <rdfs:comment xml:lang="en">Indicates that this Pokémon evolves from another. Transitive (Venusaur evolvesFrom Bulbasaur via Ivysaur), asymmetric (a Pokémon cannot be an evolution of itselfor it&apos;s own evolutions) and irreflexive.</rdfs:comment>
+        <rdfs:label xml:lang="en">evolves from</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasAbility -->
+
+    <owl:ObjectProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasAbility">
+        <owl:inverseOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isAbilityOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+        <rdfs:range rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Ability"/>
+        <rdfs:comment>&quot;Pokemon hasAbility Ability&quot; where isAbilityOf is inverse of hasAbility</rdfs:comment>
+        <rdfs:label xml:lang="en">has ability</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasExperienceGroup -->
+
+    <owl:ObjectProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasExperienceGroup">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+        <rdfs:range rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/ExperienceGroup"/>
+        <rdfs:comment xml:lang="en">Pokemon hasExperienceGroup ExperienceGroup. Relates a Pokémon to it&apos;s experience growth-rate category. (Experience type column)</rdfs:comment>
+        <rdfs:label xml:lang="en">has experience group</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasForm -->
+
+    <owl:ObjectProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasForm">
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/NonLegendaryPokemon"/>
+        <rdfs:range rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonForm"/>
+        <rdfs:label xml:lang="en">has form</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasPhysicalProfile -->
+
+    <owl:ObjectProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasPhysicalProfile">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+        <rdfs:range rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonPhysicalProfile"/>
+        <rdfs:comment xml:lang="en">Assiciated with a Pokémon form with it&apos;s height, weight and BMI measurements.</rdfs:comment>
+        <rdfs:label xml:lang="en">has physical profile</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasPrimaryType -->
+
+    <owl:ObjectProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasPrimaryType">
+        <rdfs:subPropertyOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/has_type"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+        <rdfs:range rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonType"/>
+        <rdfs:comment>Characteristics is Functional because exactly one primary type per Pokemon.</rdfs:comment>
+        <rdfs:label xml:lang="en">has primary type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasSecondaryType -->
+
+    <owl:ObjectProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasSecondaryType">
+        <rdfs:subPropertyOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/has_type"/>
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+        <rdfs:range rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonType"/>
+        <rdfs:comment xml:lang="en">Relates to a Pokémon to it&apos;s optional second type (i.e. corresponding to Type 2 Column in dataset). Absent for monotype Pokémon.</rdfs:comment>
+        <rdfs:label xml:lang="en">has secondary type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/has_type -->
+
+    <owl:ObjectProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/has_type">
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+        <rdfs:range rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonType"/>
+        <rdfs:comment xml:lang="en">Generic type relation super object property of hasPrimaryType and hasSecondaryType properties.</rdfs:comment>
+        <rdfs:label xml:lang="en">has type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isAbilityOf -->
+
+    <owl:ObjectProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isAbilityOf">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Ability"/>
+        <rdfs:range rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+        <rdfs:label xml:lang="en">is ability of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isAlolanFormOf -->
+
+    <owl:ObjectProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isAlolanFormOf">
+        <rdfs:subPropertyOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isFormOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/AlolanFormPokemon"/>
+        <rdfs:range rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+        <owl:propertyDisjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isGalarianFormOf"/>
+        <owl:propertyDisjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isMegaEvolutionOf"/>
+        <rdfs:label xml:lang="en">is alolan form of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isFormOf -->
+
+    <owl:ObjectProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isFormOf">
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonForm"/>
+        <rdfs:range rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+        <rdfs:comment xml:lang="en">Relates a Pokémon species to it&apos;s associated Pokemon Forms (e.g. Mega Charizard Y -&gt; Charizard)</rdfs:comment>
+        <rdfs:label xml:lang="en">is form of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isGalarianFormOf -->
+
+    <owl:ObjectProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isGalarianFormOf">
+        <rdfs:subPropertyOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isFormOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/GalarianFormPokemon"/>
+        <rdfs:range rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+        <owl:propertyDisjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isMegaEvolutionOf"/>
+        <rdfs:label xml:lang="en">is galarian form of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isMegaEvolutionOf -->
+
+    <owl:ObjectProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isMegaEvolutionOf">
+        <rdfs:subPropertyOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isFormOf"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MegaEvolutionPokemon"/>
+        <rdfs:range rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+        <rdfs:label xml:lang="en">is mega evolution of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/generationNumber -->
+
+    <owl:DatatypeProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/generationNumber">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Generation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasBMI -->
+
+    <owl:DatatypeProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasBMI">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonPhysicalProfile"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasCatchRate -->
+
+    <owl:DatatypeProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasCatchRate">
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasHP -->
+
+    <owl:DatatypeProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasHP">
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonPhysicalProfile"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasHeight -->
+
+    <owl:DatatypeProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasHeight">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonPhysicalProfile"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:label>hasHeight (m)</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasPokedexNumber -->
+
+    <owl:DatatypeProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasPokedexNumber">
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasWeight -->
+
+    <owl:DatatypeProperty rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasWeight">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonPhysicalProfile"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+        <rdfs:label>hasWeight (kg)</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Ability -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Ability">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isAbilityOf"/>
+                <owl:someValuesFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">A passive skill that a Pokémon may posses. Abilities comes of many different kinds of different types which can be seen in the Abilities column of the dataset.</rdfs:comment>
+        <rdfs:label xml:lang="en">Ability</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/AlolanFormPokemon -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/AlolanFormPokemon">
+        <rdfs:subClassOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/RegionalFormPokemon"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isAlolanFormOf"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/GalarianFormPokemon"/>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MegaEvolutionPokemon"/>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/StandardForm"/>
+        <rdfs:comment xml:lang="en">A regional variant that originated in Alola region in Pokémon world.</rdfs:comment>
+        <rdfs:label xml:lang="en">Alolan Variant Form</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/AlternateForm -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/AlternateForm">
+        <rdfs:subClassOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonForm"/>
+        <rdfs:comment xml:lang="en">Any non-standard form of a Pokemon</rdfs:comment>
+        <rdfs:label xml:lang="en">Alternate Form</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/DualTypePokemon -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/DualTypePokemon">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasSecondaryType"/>
+                        <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MonotypePokemon"/>
+        <rdfs:comment>A Pokémon that has 2 primary and secondary types.</rdfs:comment>
+        <rdfs:label>Dual-Type Pokémon</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Erratic -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Erratic">
+        <rdfs:subClassOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/ExperienceGroup"/>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Fast"/>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Fluctuating"/>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MediumFast"/>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MediumSlow"/>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Slow"/>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/ExperienceGroup -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/ExperienceGroup">
+        <rdfs:comment>The experience growth rate class which determines how quickly a Pokémon reaches level 100 (Experience Type column from dataset).</rdfs:comment>
+        <rdfs:label>Experience Group</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Fast -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Fast">
+        <rdfs:subClassOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/ExperienceGroup"/>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Fluctuating"/>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MediumFast"/>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MediumSlow"/>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Slow"/>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Fluctuating -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Fluctuating">
+        <rdfs:subClassOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/ExperienceGroup"/>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MediumFast"/>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MediumSlow"/>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Slow"/>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/GalarianFormPokemon -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/GalarianFormPokemon">
+        <rdfs:subClassOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/RegionalFormPokemon"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isGalarianFormOf"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MegaEvolutionPokemon"/>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/StandardForm"/>
+        <rdfs:comment xml:lang="en">A regional variant that originated in the Galar region in Pokémon world.</rdfs:comment>
+        <rdfs:label xml:lang="en">Galarian Variant Form</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Generation -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Generation">
+        <rdfs:comment xml:lang="en">Number from 1 to 8 (technically 9 but dataset only is not updated for 9) in which the Pokèmon was first introduced, corresponding to the Generation column.</rdfs:comment>
+        <rdfs:label xml:lang="en">Generation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/LegendaryPokemon -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/LegendaryPokemon">
+        <rdfs:subClassOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/NonLegendaryPokemon"/>
+        <rdfs:label xml:lang="en">Legendary Pokemon Species</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MediumFast -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MediumFast">
+        <rdfs:subClassOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/ExperienceGroup"/>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MediumSlow"/>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Slow"/>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MediumSlow -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MediumSlow">
+        <rdfs:subClassOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/ExperienceGroup"/>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Slow"/>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MegaEvolutionPokemon -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MegaEvolutionPokemon">
+        <rdfs:subClassOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/AlternateForm"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/isMegaEvolutionOf"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/StandardForm"/>
+        <rdfs:comment xml:lang="en">Temporary powerup alternate form acheivable during battles.</rdfs:comment>
+        <rdfs:label xml:lang="en">Mega Evolution Pokémon</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MonotypePokemon -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MonotypePokemon">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasSecondaryType"/>
+                        <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:cardinality>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+        <rdfs:comment>A Pokémon that has exactly one type (1, primary but 0 secondary type)</rdfs:comment>
+        <rdfs:label>Monotype Pokémon</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/NonLegendaryPokemon -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/NonLegendaryPokemon">
+        <rdfs:subClassOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon"/>
+        <rdfs:comment>This class includes almost all of the Pokemon except for Legendary Pokémon (disjoint relation).</rdfs:comment>
+        <rdfs:label xml:lang="en">Non Legendary Pokemon Species</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokemon -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokemon">
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pokèmon">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/belongs_to_generation"/>
+                <owl:someValuesFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Generation"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasAbility"/>
+                <owl:someValuesFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Ability"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasForm"/>
+                <owl:someValuesFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonForm"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasPrimaryType"/>
+                <owl:someValuesFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonType"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasSecondaryType"/>
+                <owl:allValuesFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonType"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/hasPhysicalProfile"/>
+                <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">Pokemon subClassOf hasPrimaryType some Type (i.e. every Pokemon must have at least one type)</rdfs:comment>
+        <rdfs:label xml:lang="en">Pokémon</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonForm -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonForm">
+        <rdfs:comment xml:lang="en">A specific variant or form of Pokémon species that may differ in stats, types or appearance (E.g. Vulpix is FireType in Standard Form in Kanto region and IceType in Alolan region)</rdfs:comment>
+        <rdfs:label>Pokémon Form</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonPhysicalProfile -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonPhysicalProfile">
+        <rdfs:comment xml:lang="en">The physical measurements of a Pokémon: Height(m), Weight(kg) and Body Mass Index (BMI) corresponding to the Height, Weight and BMI in dataset.</rdfs:comment>
+        <rdfs:label xml:lang="en">Pokémon Physical Profile</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonType -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonType">
+        <rdfs:comment xml:lang="en">One of 18 elemental types that categorises the Pokemon and their moves (My personal favourite Ghost type).</rdfs:comment>
+        <rdfs:label xml:lang="en">Pokémon Type</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/RegionalFormPokemon -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/RegionalFormPokemon">
+        <rdfs:subClassOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/AlternateForm"/>
+        <rdfs:comment xml:lang="en">A form of a Pokemon species that developed differently depending on different region because of different environment.</rdfs:comment>
+        <rdfs:label xml:lang="en">Regional Form Pokémon</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Slow -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Slow">
+        <rdfs:subClassOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/ExperienceGroup"/>
+    </owl:Class>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/StandardForm -->
+
+    <owl:Class rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/StandardForm">
+        <rdfs:subClassOf rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonForm"/>
+        <rdfs:comment xml:lang="en">Any standard form of a Pokémon.</rdfs:comment>
+        <rdfs:label xml:lang="en">Standard Form</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Alolan_Meowth -->
+
+    <owl:NamedIndividual rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Alolan_Meowth">
+        <rdf:type rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/AlolanFormPokemon"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Charizard"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Galarian_Meowth"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MegaCharizardX"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MegaCharizardY"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Meowth"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Mewto"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pikachu"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Charizard -->
+
+    <owl:NamedIndividual rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Charizard">
+        <rdf:type rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/NonLegendaryPokemon"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Galarian_Meowth"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MegaCharizardX"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MegaCharizardY"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Meowth"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Mewto"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pikachu"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/CharizardPhysical -->
+
+    <owl:NamedIndividual rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/CharizardPhysical">
+        <rdf:type rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonPhysicalProfile"/>
+        <hasBMI rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">31.3</hasBMI>
+        <hasHeight rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.7</hasHeight>
+        <hasWeight rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">90.5</hasWeight>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Electric -->
+
+    <owl:NamedIndividual rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Electric">
+        <rdf:type rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonType"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Fire"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Normal"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Fire -->
+
+    <owl:NamedIndividual rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Fire">
+        <rdf:type rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonType"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Normal"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Galarian_Meowth -->
+
+    <owl:NamedIndividual rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Galarian_Meowth">
+        <rdf:type rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/GalarianFormPokemon"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MegaCharizardX"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Meowth"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Mewto"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pikachu"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Generation_I -->
+
+    <owl:NamedIndividual rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Generation_I">
+        <rdf:type rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Generation"/>
+        <rdfs:label xml:lang="en">Generation I</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MegaCharizardX -->
+
+    <owl:NamedIndividual rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MegaCharizardX">
+        <rdf:type rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MegaEvolutionPokemon"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MegaCharizardY"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Meowth"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Mewto"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pikachu"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MegaCharizardY -->
+
+    <owl:NamedIndividual rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MegaCharizardY">
+        <rdf:type rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/MegaEvolutionPokemon"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Meowth"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Mewto"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Meowth -->
+
+    <owl:NamedIndividual rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Meowth">
+        <rdf:type rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/NonLegendaryPokemon"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Mewto"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pikachu"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Mewto -->
+
+    <owl:NamedIndividual rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Mewto">
+        <rdf:type rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/LegendaryPokemon"/>
+        <owl:differentFrom rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pikachu"/>
+        <rdfs:comment xml:lang="en">The only legendary Pokemon among the Individuals</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Normal -->
+
+    <owl:NamedIndividual rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Normal">
+        <rdf:type rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/PokémonType"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pikachu -->
+
+    <owl:NamedIndividual rdf:about="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/Pikachu">
+        <rdf:type rdf:resource="http:/www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/NonLegendaryPokemon"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
