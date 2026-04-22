@@ -1,0 +1,54 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+<http://human.owl#NCI_C12456> owl:equivalentClass <http://mouse.owl#MA_0000171> .
+
+<http://human.owl#NCI_C12458> owl:equivalentClass <http://mouse.owl#MA_0000173> .
+
+<http://human.owl#NCI_C32599> owl:equivalentClass <http://mouse.owl#MA_0000108> .
+
+<http://human.owl#NCI_C32797> owl:equivalentClass <http://mouse.owl#MA_0002323> .
+
+<http://human.owl#NCI_C33651> owl:equivalentClass <http://mouse.owl#MA_0002388> .
+
+<http://human.owl#NCI_C33709> owl:equivalentClass <http://mouse.owl#MA_0002389> .
+
+<http://human.owl#NCI_C52891> owl:equivalentClass <http://mouse.owl#MA_0002273> .
+
+<http://human.owl#NCI_C52892> owl:equivalentClass <http://mouse.owl#MA_0002274> .
+
+<http://human.owl#NCI_C52893> owl:equivalentClass <http://mouse.owl#MA_0002275> .
+
+<http://human.owl#NCI_C52895> owl:equivalentClass <http://mouse.owl#MA_0002276> .
+
+<http://human.owl#NCI_C52928> owl:equivalentClass <http://mouse.owl#MA_0002307> .
+
+<http://human.owl#NCI_C52944> owl:equivalentClass <http://mouse.owl#MA_0002322> .
+
+<http://human.owl#NCI_C52946> owl:equivalentClass <http://mouse.owl#MA_0002330> .
+
+<http://human.owl#NCI_C52972> owl:equivalentClass <http://mouse.owl#MA_0002349> .
+
+<http://human.owl#NCI_C52976> owl:equivalentClass <http://mouse.owl#MA_0002352> .
+
+<http://human.owl#NCI_C52987> owl:equivalentClass <http://mouse.owl#MA_0002371> .
+
+<http://human.owl#NCI_C53069> owl:equivalentClass <http://mouse.owl#MA_0002385> .
+
+<http://human.owl#NCI_C53070> owl:equivalentClass <http://mouse.owl#MA_0002386> .
+
+<http://human.owl#NCI_C53071> owl:equivalentClass <http://mouse.owl#MA_0002387> .
+
+<http://human.owl#NCI_C53176> owl:equivalentClass <http://mouse.owl#MA_0002375> .
+
+<http://www.geneontology.org/formats/oboInOwl#DbXref> owl:equivalentClass <http://www.geneontology.org/formats/oboInOwl#DbXref> .
+
+<http://www.geneontology.org/formats/oboInOwl#Definition> owl:equivalentClass <http://www.geneontology.org/formats/oboInOwl#Definition> .
+
+<http://www.geneontology.org/formats/oboInOwl#ObsoleteClass> owl:equivalentClass <http://www.geneontology.org/formats/oboInOwl#ObsoleteClass> .
+
+<http://www.geneontology.org/formats/oboInOwl#Subset> owl:equivalentClass <http://www.geneontology.org/formats/oboInOwl#Subset> .
+
+<http://www.geneontology.org/formats/oboInOwl#Synonym> owl:equivalentClass <http://www.geneontology.org/formats/oboInOwl#Synonym> .
+
+<http://www.geneontology.org/formats/oboInOwl#SynonymType> owl:equivalentClass <http://www.geneontology.org/formats/oboInOwl#SynonymType> .
+
