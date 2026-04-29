@@ -12,7 +12,7 @@ This file uses Sentence-Transformers based on the following research.
 }
 """
 
-from rdflib.namespace import OWL
+from rdflib.namespace import OWL, RDFS
 from sentence_transformers import SentenceTransformer
 from sklearn.metrics.pairwise import cosine_similarity
 from AccessEntityLabels import OntologyAccessor
@@ -27,8 +27,8 @@ def embeddingMatcher(o1, o2, threshold=0.90):
     mappings = []
 
     # Getting all labels for both ontologies.
-    entities1 = (o1.getClasses())
-    entities2 = (o2.getClasses())
+    entities1 = list(o1.getClasses())
+    entities2 = list(o2.getClasses())
 
     print(f"entity1: {entities1}")
 
@@ -56,27 +56,40 @@ def embeddingMatcherScaled(o1, o2, threshold=0.90, top_k=10):
     model = MODEL
     mappings = []
 
-    # Getting all labels for both ontologies.
-    entities1 = list(o1.getClasses())
-    entities2 = list(o2.getClasses())
 
-    print(f"entity1: {entities1}")
+    def matchPair(entities1, entities2, predicate, subPredicate):
+        # Getting all labels for both ontologies.
+        labels1 = [" ".join(o1.getRDFSLabelsForEntity(e)) for e in entities1]
+        labels2 = [" ".join(o2.getRDFSLabelsForEntity(e)) for e in entities2]
 
-    labels1 = [" ".join(o1.getRDFSLabelsForEntity(e)) for e in entities1]
-    labels2 = [" ".join(o2.getRDFSLabelsForEntity(e)) for e in entities2]
+        embedding1 = model.encode(labels1, show_progress_bar=True, convert_to_tensor=True)
+        embedding2 = model.encode(labels2, show_progress_bar=True, convert_to_tensor=True)
 
-    embedding1 = model.encode(labels1, show_progress_bar=True)
-    embedding2 = model.encode(labels2, show_progress_bar=True)
+        matches = util.semantic_search(embedding1, embedding2, top_k=top_k)
+        print(f"Labels1: {labels1}")
+        print(f"Scores: {matches}")
 
-    matches = util.semantic_search(embedding1, embedding2, top_k=top_k)
-    print(f"Labels1: {labels1}")
-    print(f"Scores: {matches}")
+        # Time complexity O(nxm)
+        for i, ent1 in enumerate(entities1):
+            for match in matches[i]:
+                ent2 = entities2[match['corpus_id']]
+                score = match['score']
+                if score >= threshold:
+                    print(f"{ent1.name} <-> {ent2.name} : {match['score']:.3f} : {match['corpus_id']}")
+                    mappings.append((ent1.iri, predicate, ent2.iri))
+                elif score >= (threshold - 0.05): # Sub-threshold for sub-class & sub-property
+                    mappings.append((ent1.iri, subPredicate, ent2.iri)) if subPredicate != OWL.sameAs else ...
 
-    # Time complexity O(nxm)
-    for i, cls1 in enumerate(entities1):
-        for match in matches[i]:
-            if match['score'] >= threshold:
-                cls2 = entities2[match['corpus_id']]
-                mappings.append((cls1.iri, OWL.equivalentClass, cls2.iri))
+    # For Classes.
+    classes1, classes2 = list(o1.getClasses()), list(o2.getClasses())
+    matchPair(classes1, classes2, predicate=OWL.equivalentClass, subPredicate=RDFS.subClassOf)
+
+    # For data + object properties
+    prop1, prop2 = list(o1.getDataProperties()) + list(o1.getObjectProperties()), list(o2.getDataProperties()) + list(o2.getObjectProperties())
+    matchPair(prop1, prop2, OWL.equivalentProperty, RDFS.subPropertyOf)
+
+    # For individuals.
+    indiv1, indiv2 = list(o1.getIndividuals()), list(o2.getIndividuals())
+    matchPair(indiv1, indiv2, OWL.sameAs, OWL.sameAs)
 
     return mappings

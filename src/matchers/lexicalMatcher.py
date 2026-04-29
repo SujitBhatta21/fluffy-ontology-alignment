@@ -80,9 +80,10 @@ def lexicalMatcherScaled(o1, o2, threshold=0.90, max_per_token=10):
                 if matched:
                     mappings.append((entity1.iri, predicate, entity2.iri))
                     seen.add((entity1.iri, entity2.iri))
-                if subMatched:
-                    mappings.append((entity1.iri, subPredicate, entity2.iri))
-                    seen.add((entity1.iri, entity2.iri))
+                elif subMatched:
+                    if subPredicate != OWL.sameAs:  # Ignore Individual if matched at lower threshold cause it has no subPredicate.
+                        mappings.append((entity1.iri, subPredicate, entity2.iri))
+                        seen.add((entity1.iri, entity2.iri))
 
     matchPair(o1.getClasses(), classIndex, OWL.equivalentClass, RDFS.subClassOf)
     matchPair(list(o1.getObjectProperties()) + list(o1.getDataProperties()), propertyIndex, OWL.equivalentProperty, RDFS.subPropertyOf)
