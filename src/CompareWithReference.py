@@ -1,3 +1,6 @@
+"""
+Precision and Recall code sourced from Lab 5.
+"""
 from rdflib import Graph
 
 
