@@ -36,11 +36,9 @@ def compareWithReference(reference_mappings_file, system_mappings_file):
             
     precision = tp/(tp+fp) if (tp+fp) > 0 else 0
     recall = tp/(tp+fn) if (tp+fn) > 0 else 0
-    f_score = (2*precision*recall)/(precision+recall)
-    #print(tp, tp2)
-    #print(fp)
-    #print(fn)
+    f_score = (2*precision*recall)/(precision+recall) if (precision+recall) > 0 else 0
     print("Comparing '" + system_mappings_file + "' with '" + reference_mappings_file)
     print("\tPrecision: " + str(precision))
     print("\tRecall: " + str(recall))
     print("\tF-Score: " + str(f_score))
+    return precision, recall, f_score
