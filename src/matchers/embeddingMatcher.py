@@ -10,11 +10,11 @@ This file uses Sentence-Transformers based on the following research.
   publisher = "Association for Computational Linguistics",
   url = "https://arxiv.org/abs/1908.10084",
 }
+DOCUMENTATION: https://sbert.net/index.html 
 """
 
 from rdflib.namespace import OWL, RDFS
 from sentence_transformers import SentenceTransformer
-from sklearn.metrics.pairwise import cosine_similarity
 from AccessEntityLabels import OntologyAccessor
 from sentence_transformers import util
 
@@ -22,35 +22,56 @@ from sentence_transformers import util
 # Change model if needed currently used default documentation used model.
 MODEL = SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")
 
+
 def embeddingMatcher(o1, o2, threshold=0.90):
     model = MODEL
     mappings = []
 
-    # Getting all labels for both ontologies.
-    entities1 = list(o1.getClasses())
-    entities2 = list(o2.getClasses())
+    def matchPair(entities1, entities2, predicate, subPredicate):
+        if not entities1 or not entities2:
+            return
 
-    print(f"entity1: {entities1}")
+        # Getting all labels for both ontologies.
+        entities1 = list(o1.getClasses())
+        entities2 = list(o2.getClasses())
 
-    labels1 = [" ".join(o1.getRDFSLabelsForEntity(e)) for e in entities1]
-    labels2 = [" ".join(o2.getRDFSLabelsForEntity(e)) for e in entities2]
+        print(f"entity1: {entities1}")
 
-    embedding1 = model.encode(labels1, show_progress_bar=True)
-    embedding2 = model.encode(labels2, show_progress_bar=True)
+        labels1 = [" ".join(o1.getRDFSLabelsForEntity(e)) for e in entities1]
+        labels2 = [" ".join(o2.getRDFSLabelsForEntity(e)) for e in entities2]
 
-    scores = cosine_similarity(embedding1, embedding2)
+        embeddings1 = model.encode(labels1, show_progress_bar=True)
+        embeddings2 = model.encode(labels2, show_progress_bar=True)
 
-    # Time complexity O(nxm)
-    for i, cls1 in enumerate(entities1):
-        for j, cls2 in enumerate(entities2):
-            if scores[i][j] >= threshold:
-                mappings.append((cls1.iri, OWL.equivalentClass, cls2.iri))
+        # Compute cosine similarities
+        similarity_scores = model.similarity(embeddings1, embeddings2)
+
+        # Time complexity O(nxm)
+        for i, ent1 in enumerate(entities1):
+            for j, ent2 in enumerate(entities2):
+                if similarity_scores[i][j] >= threshold:
+                    mappings.append((ent1.iri, OWL.equivalentClass, ent2.iri))
+
+    # For Classes.
+    classes1, classes2 = list(o1.getClasses()), list(o2.getClasses())
+    matchPair(classes1, classes2, predicate=OWL.equivalentClass, subPredicate=RDFS.subClassOf)
+
+    # For data + object properties
+    prop1, prop2 = list(o1.getDataProperties()) + list(o1.getObjectProperties()), list(o2.getDataProperties()) + list(o2.getObjectProperties())
+    matchPair(prop1, prop2, OWL.equivalentProperty, RDFS.subPropertyOf)
+
+    # For individuals.
+    indiv1, indiv2 = list(o1.getIndividuals()), list(o2.getIndividuals())
+    matchPair(indiv1, indiv2, OWL.sameAs, OWL.sameAs)
+
 
     return mappings
 
 
+
 """
 Improvement to make is making a scaled version using util.semantic_search.
+Sourced from: https://sbert.net/examples/sentence_transformer/applications/semantic-search/README.html
 """
 def embeddingMatcherScaled(o1, o2, threshold=0.90, top_k=10):
     model = MODEL
@@ -58,16 +79,19 @@ def embeddingMatcherScaled(o1, o2, threshold=0.90, top_k=10):
 
 
     def matchPair(entities1, entities2, predicate, subPredicate):
-        # Getting all labels for both ontologies.
-        labels1 = [" ".join(o1.getRDFSLabelsForEntity(e)) for e in entities1]
-        labels2 = [" ".join(o2.getRDFSLabelsForEntity(e)) for e in entities2]
+        # if empty i.e. [] return.
+        if not entities1 or not entities2:
+            return
 
-        embedding1 = model.encode(labels1, show_progress_bar=True, convert_to_tensor=True)
-        embedding2 = model.encode(labels2, show_progress_bar=True, convert_to_tensor=True)
+        # Fall back to entity name if no label exists, avoids empty-string embeddings.
+        labels1 = [" ".join(o1.getRDFSLabelsForEntity(e)) or e.name for e in entities1]
+        labels2 = [" ".join(o2.getRDFSLabelsForEntity(e)) or e.name for e in entities2]
 
-        matches = util.semantic_search(embedding1, embedding2, top_k=top_k)
-        print(f"Labels1: {labels1}")
-        print(f"Scores: {matches}")
+        embeddings1 = model.encode(labels1, show_progress_bar=True, convert_to_tensor=True)
+        embeddings2 = model.encode(labels2, show_progress_bar=True, convert_to_tensor=True)
+
+        # Using cosine-similarity and torch.topk to find the highest k scores.
+        matches = util.semantic_search(embeddings1, embeddings2, top_k=top_k)
 
         # Time complexity O(nxm)
         for i, ent1 in enumerate(entities1):
