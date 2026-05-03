@@ -1,0 +1,34 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://cmt#Conference> rdfs:subClassOf <http://ekaw#Conference_Participant>,
+        <http://ekaw#Conference_Trip> ;
+    owl:equivalentClass <http://ekaw#Conference> .
+
+<http://cmt#ConferenceMember> rdfs:subClassOf <http://ekaw#Conference>,
+        <http://ekaw#Conference_Participant> .
+
+<http://cmt#Document> owl:equivalentClass <http://ekaw#Document> .
+
+<http://cmt#Meta-Review> rdfs:subClassOf <http://ekaw#Review> .
+
+<http://cmt#Meta-Reviewer> rdfs:subClassOf <http://ekaw#Possible_Reviewer> .
+
+<http://cmt#Paper> rdfs:subClassOf <http://ekaw#Poster_Paper> ;
+    owl:equivalentClass <http://ekaw#Paper> .
+
+<http://cmt#PaperAbstract> owl:equivalentClass <http://ekaw#Paper> .
+
+<http://cmt#Person> owl:equivalentClass <http://ekaw#Person> .
+
+<http://cmt#Review> rdfs:subClassOf <http://ekaw#Positive_Review> ;
+    owl:equivalentClass <http://ekaw#Review> .
+
+<http://cmt#Reviewer> owl:equivalentClass <http://ekaw#Possible_Reviewer>,
+        <http://ekaw#Review> .
+
+<http://cmt#reviewsPerPaper> owl:equivalentProperty <http://ekaw#reviewOfPaper>,
+        <http://ekaw#reviewerOfPaper> .
+
+<http://cmt#writtenBy> owl:equivalentProperty <http://ekaw#writtenBy> .
+

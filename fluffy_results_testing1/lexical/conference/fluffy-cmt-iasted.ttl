@@ -1,0 +1,12 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+<http://cmt#Author> owl:equivalentClass <http://iasted#Author> .
+
+<http://cmt#Document> owl:equivalentClass <http://iasted#Document> .
+
+<http://cmt#Person> owl:equivalentClass <http://iasted#Person> .
+
+<http://cmt#Review> owl:equivalentClass <http://iasted#Review> .
+
+<http://cmt#Reviewer> owl:equivalentClass <http://iasted#Reviewer> .
+

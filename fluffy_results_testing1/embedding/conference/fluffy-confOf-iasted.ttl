@@ -1,0 +1,25 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://confOf#Author> owl:equivalentClass <http://iasted#Author> .
+
+<http://confOf#Banquet> owl:equivalentClass <http://iasted#Dinner_banquet> .
+
+<http://confOf#City> owl:equivalentClass <http://iasted#City> .
+
+<http://confOf#Conference> rdfs:subClassOf <http://iasted#Conference_building>,
+        <http://iasted#Conference_hall>,
+        <http://iasted#One_conference_day> ;
+    owl:equivalentClass <http://iasted#Conference_city>,
+        <http://iasted#Conference_state> .
+
+<http://confOf#Person> owl:equivalentClass <http://iasted#Person> .
+
+<http://confOf#Student> rdfs:subClassOf <http://iasted#Student_lecturer> .
+
+<http://confOf#Submission_event> rdfs:subClassOf <http://iasted#Submission> .
+
+<http://confOf#Tutorial> owl:equivalentClass <http://iasted#Tutorial> .
+
+<http://confOf#writes> owl:equivalentProperty <http://iasted#write> .
+

@@ -1,0 +1,34 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://cmt#Author> owl:equivalentClass <http://sigkdd#Author> .
+
+<http://cmt#Co-author> owl:equivalentClass <http://sigkdd#Author> .
+
+<http://cmt#Conference> rdfs:subClassOf <http://sigkdd#Conference_hall> ;
+    owl:equivalentClass <http://sigkdd#Conference> .
+
+<http://cmt#ConferenceMember> rdfs:subClassOf <http://sigkdd#Conference> .
+
+<http://cmt#Document> owl:equivalentClass <http://sigkdd#Document> .
+
+<http://cmt#Meta-Review> rdfs:subClassOf <http://sigkdd#Review> .
+
+<http://cmt#Paper> owl:equivalentClass <http://sigkdd#Paper> .
+
+<http://cmt#PaperAbstract> owl:equivalentClass <http://sigkdd#Paper> .
+
+<http://cmt#Person> owl:equivalentClass <http://sigkdd#Person> .
+
+<http://cmt#Review> owl:equivalentClass <http://sigkdd#Review> .
+
+<http://cmt#Reviewer> owl:equivalentClass <http://sigkdd#Review> .
+
+<http://cmt#date> owl:equivalentProperty <http://sigkdd#Date> .
+
+<http://cmt#email> owl:equivalentProperty <http://sigkdd#E-mail> .
+
+<http://cmt#name> owl:equivalentProperty <http://sigkdd#Name> .
+
+<http://cmt#submitPaper> rdfs:subPropertyOf <http://sigkdd#submit> .
+

@@ -1,0 +1,14 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+<http://edas#Author> owl:equivalentClass <http://iasted#Author> .
+
+<http://edas#Document> owl:equivalentClass <http://iasted#Document> .
+
+<http://edas#Person> owl:equivalentClass <http://iasted#Person> .
+
+<http://edas#Place> owl:equivalentClass <http://iasted#Place> .
+
+<http://edas#Review> owl:equivalentClass <http://iasted#Review> .
+
+<http://edas#Reviewer> owl:equivalentClass <http://iasted#Reviewer> .
+

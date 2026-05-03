@@ -1,0 +1,79 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://ekaw#Camera_Ready_Paper> rdfs:subClassOf <http://iasted#Camera_ready_manuscript_deadline> .
+
+<http://ekaw#Conference> rdfs:subClassOf <http://iasted#Conference_building>,
+        <http://iasted#Conference_hall>,
+        <http://iasted#One_conference_day> ;
+    owl:equivalentClass <http://iasted#Conference_city>,
+        <http://iasted#Conference_state> .
+
+<http://ekaw#Conference_Banquet> rdfs:subClassOf <http://iasted#Conference_activity>,
+        <http://iasted#Conference_building>,
+        <http://iasted#Conference_city>,
+        <http://iasted#Conference_hall>,
+        <http://iasted#Conference_hotel>,
+        <http://iasted#Conference_restaurant> ;
+    owl:equivalentClass <http://iasted#Dinner_banquet> .
+
+<http://ekaw#Conference_Paper> rdfs:subClassOf <http://iasted#Conference_activity>,
+        <http://iasted#Conference_building>,
+        <http://iasted#Conference_state> .
+
+<http://ekaw#Conference_Participant> rdfs:subClassOf <http://iasted#Conference_building>,
+        <http://iasted#Conference_city> ;
+    owl:equivalentClass <http://iasted#Conference_activity>,
+        <http://iasted#Conference_state> .
+
+<http://ekaw#Conference_Proceedings> rdfs:subClassOf <http://iasted#Conference_building>,
+        <http://iasted#Conference_state> .
+
+<http://ekaw#Conference_Session> rdfs:subClassOf <http://iasted#Conference_activity>,
+        <http://iasted#Conference_state> .
+
+<http://ekaw#Conference_Trip> rdfs:subClassOf <http://iasted#Conference_activity>,
+        <http://iasted#Conference_hall>,
+        <http://iasted#Conference_state>,
+        <http://iasted#One_conference_day> ;
+    owl:equivalentClass <http://iasted#Conference_city>,
+        <http://iasted#Conference_days>,
+        <http://iasted#Conference_hotel> .
+
+<http://ekaw#Demo_Session> rdfs:subClassOf <http://iasted#Session> .
+
+<http://ekaw#Document> owl:equivalentClass <http://iasted#Document> .
+
+<http://ekaw#Individual_Presentation> rdfs:subClassOf <http://iasted#Presentation> .
+
+<http://ekaw#Location> rdfs:subClassOf <http://iasted#Place> .
+
+<http://ekaw#Person> owl:equivalentClass <http://iasted#Person> .
+
+<http://ekaw#Positive_Review> rdfs:subClassOf <http://iasted#Review> .
+
+<http://ekaw#Possible_Reviewer> owl:equivalentClass <http://iasted#Reviewer> .
+
+<http://ekaw#Presenter> owl:equivalentClass <http://iasted#Hotel_presenter>,
+        <http://iasted#One_day_presenter>,
+        <http://iasted#Presenter_city>,
+        <http://iasted#Presenter_house>,
+        <http://iasted#Presenter_state>,
+        <http://iasted#Presenter_university> .
+
+<http://ekaw#Regular_Session> rdfs:subClassOf <http://iasted#Session> .
+
+<http://ekaw#Review> owl:equivalentClass <http://iasted#Review>,
+        <http://iasted#Reviewer> .
+
+<http://ekaw#Session> rdfs:subClassOf <http://iasted#Session_room> ;
+    owl:equivalentClass <http://iasted#Session> .
+
+<http://ekaw#Session_Chair> rdfs:subClassOf <http://iasted#Brief_introduction_for_Session_chair>,
+        <http://iasted#Session_room> ;
+    owl:equivalentClass <http://iasted#Session_chair> .
+
+<http://ekaw#Student> rdfs:subClassOf <http://iasted#Student_lecturer> .
+
+<http://ekaw#Tutorial> owl:equivalentClass <http://iasted#Tutorial> .
+

@@ -1,0 +1,12 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+<http://cmt#Conference> owl:equivalentClass <http://conference#Conference> .
+
+<http://cmt#Paper> owl:equivalentClass <http://conference#Paper> .
+
+<http://cmt#Person> owl:equivalentClass <http://conference#Person> .
+
+<http://cmt#Review> owl:equivalentClass <http://conference#Review> .
+
+<http://cmt#Reviewer> owl:equivalentClass <http://conference#Reviewer> .
+

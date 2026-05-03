@@ -1,0 +1,48 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://confOf#Banquet> owl:equivalentClass <http://ekaw#Conference_Banquet> .
+
+<http://confOf#Chair_PC> rdfs:subClassOf <http://ekaw#OC_Chair>,
+        <http://ekaw#Workshop_Chair> ;
+    owl:equivalentClass <http://ekaw#PC_Chair> .
+
+<http://confOf#Conference> rdfs:subClassOf <http://ekaw#Conference_Participant>,
+        <http://ekaw#Conference_Trip> ;
+    owl:equivalentClass <http://ekaw#Conference> .
+
+<http://confOf#Event> owl:equivalentClass <http://ekaw#Event> .
+
+<http://confOf#Member> owl:equivalentClass <http://ekaw#SC_Member> .
+
+<http://confOf#Member_PC> rdfs:subClassOf <http://ekaw#SC_Member> ;
+    owl:equivalentClass <http://ekaw#PC_Member> .
+
+<http://confOf#Organization> rdfs:subClassOf <http://ekaw#Organising_Agency> ;
+    owl:equivalentClass <http://ekaw#Organisation> .
+
+<http://confOf#Paper> rdfs:subClassOf <http://ekaw#Poster_Paper> ;
+    owl:equivalentClass <http://ekaw#Paper> .
+
+<http://confOf#Person> owl:equivalentClass <http://ekaw#Person> .
+
+<http://confOf#Poster> owl:equivalentClass <http://ekaw#Poster_Paper> .
+
+<http://confOf#Social_event> owl:equivalentClass <http://ekaw#Social_Event> .
+
+<http://confOf#Student> owl:equivalentClass <http://ekaw#Student> .
+
+<http://confOf#Topic> rdfs:subClassOf <http://ekaw#Research_Topic> .
+
+<http://confOf#Tutorial> owl:equivalentClass <http://ekaw#Tutorial> .
+
+<http://confOf#University> rdfs:subClassOf <http://ekaw#Academic_Institution> ;
+    owl:equivalentClass <http://ekaw#University> .
+
+<http://confOf#Workshop> owl:equivalentClass <http://ekaw#Workshop>,
+        <http://ekaw#Workshop_Paper> .
+
+<http://confOf#location> rdfs:subPropertyOf <http://ekaw#locationOf> .
+
+<http://confOf#writtenBy> owl:equivalentProperty <http://ekaw#writtenBy> .
+

@@ -1,0 +1,42 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://conference#Conference> rdfs:subClassOf <http://edas#ConferenceDinner>,
+        <http://edas#ConferenceVenuePlace> ;
+    owl:equivalentClass <http://edas#Conference>,
+        <http://edas#ConferenceEvent>,
+        <http://edas#ConferenceSession> .
+
+<http://conference#Conference_part> owl:equivalentClass <http://edas#Conference> .
+
+<http://conference#Conference_participant> rdfs:subClassOf <http://edas#Conference> .
+
+<http://conference#Conference_www> owl:equivalentClass <http://edas#Conference> .
+
+<http://conference#Organization> owl:equivalentClass <http://edas#Organization>,
+        <http://edas#OrganizationalMeeting> .
+
+<http://conference#Paper> rdfs:subClassOf <http://edas#PaperPresentation> ;
+    owl:equivalentClass <http://edas#Paper> .
+
+<http://conference#Person> owl:equivalentClass <http://edas#Person> .
+
+<http://conference#Review> rdfs:subClassOf <http://edas#ReviewForm>,
+        <http://edas#ReviewQuestion>,
+        <http://edas#ReviewRating> ;
+    owl:equivalentClass <http://edas#Review>,
+        <http://edas#Reviewer> .
+
+<http://conference#Reviewer> owl:equivalentClass <http://edas#Review>,
+        <http://edas#Reviewer> .
+
+<http://conference#Topic> owl:equivalentClass <http://edas#Topic> .
+
+<http://conference#Workshop> owl:equivalentClass <http://edas#Workshop> .
+
+<http://conference#has_the_first_name> owl:equivalentProperty <http://edas#hasFirstName> .
+
+<http://conference#is_a_starting_date> owl:equivalentProperty <http://edas#startDate> .
+
+<http://conference#is_an_ending_date> owl:equivalentProperty <http://edas#endDate> .
+

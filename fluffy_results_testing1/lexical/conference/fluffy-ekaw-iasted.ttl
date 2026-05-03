@@ -1,0 +1,14 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+<http://ekaw#Document> owl:equivalentClass <http://iasted#Document> .
+
+<http://ekaw#Person> owl:equivalentClass <http://iasted#Person> .
+
+<http://ekaw#Review> owl:equivalentClass <http://iasted#Review> .
+
+<http://ekaw#Session> owl:equivalentClass <http://iasted#Session> .
+
+<http://ekaw#Session_Chair> owl:equivalentClass <http://iasted#Session_chair> .
+
+<http://ekaw#Tutorial> owl:equivalentClass <http://iasted#Tutorial> .
+

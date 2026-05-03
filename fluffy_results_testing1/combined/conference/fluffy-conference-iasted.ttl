@@ -1,0 +1,62 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://conference#Active_conference_participant> rdfs:subClassOf <http://iasted#Conference_activity> .
+
+<http://conference#Conference> rdfs:subClassOf <http://iasted#Conference_building>,
+        <http://iasted#Conference_hall>,
+        <http://iasted#One_conference_day> ;
+    owl:equivalentClass <http://iasted#Conference_city>,
+        <http://iasted#Conference_state> .
+
+<http://conference#Conference_announcement> rdfs:subClassOf <http://iasted#One_conference_day> .
+
+<http://conference#Conference_applicant> rdfs:subClassOf <http://iasted#Conference_building>,
+        <http://iasted#Conference_state> .
+
+<http://conference#Conference_contribution> rdfs:subClassOf <http://iasted#Conference_building> .
+
+<http://conference#Conference_document> rdfs:subClassOf <http://iasted#Conference_activity>,
+        <http://iasted#Conference_building> .
+
+<http://conference#Conference_part> rdfs:subClassOf <http://iasted#Conference_activity>,
+        <http://iasted#Conference_building>,
+        <http://iasted#Conference_city>,
+        <http://iasted#Conference_days>,
+        <http://iasted#Conference_hall>,
+        <http://iasted#One_conference_day> ;
+    owl:equivalentClass <http://iasted#Conference_state> .
+
+<http://conference#Conference_participant> rdfs:subClassOf <http://iasted#Conference_building>,
+        <http://iasted#Conference_city> ;
+    owl:equivalentClass <http://iasted#Conference_activity>,
+        <http://iasted#Conference_state> .
+
+<http://conference#Conference_proceedings> rdfs:subClassOf <http://iasted#Conference_building>,
+        <http://iasted#Conference_state> .
+
+<http://conference#Conference_www> rdfs:subClassOf <http://iasted#Conference_hotel>,
+        <http://iasted#One_conference_day> ;
+    owl:equivalentClass <http://iasted#Conference_city>,
+        <http://iasted#Conference_hall>,
+        <http://iasted#Conference_state> .
+
+<http://conference#Passive_conference_participant> rdfs:subClassOf <http://iasted#Conference_activity> .
+
+<http://conference#Person> owl:equivalentClass <http://iasted#Person> .
+
+<http://conference#Presentation> owl:equivalentClass <http://iasted#Presentation> .
+
+<http://conference#Publisher> rdfs:subClassOf <http://iasted#Publication> .
+
+<http://conference#Review> owl:equivalentClass <http://iasted#Review>,
+        <http://iasted#Reviewer> .
+
+<http://conference#Reviewer> owl:equivalentClass <http://iasted#Review>,
+        <http://iasted#Reviewer> .
+
+<http://conference#Tutorial> owl:equivalentClass <http://iasted#Tutorial> .
+
+<http://conference#is_given_by> owl:equivalentProperty <http://iasted#is_given_by>,
+        <http://iasted#is_given_to> .
+

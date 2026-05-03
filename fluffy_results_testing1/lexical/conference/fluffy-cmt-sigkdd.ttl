@@ -1,0 +1,19 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://cmt#Author> owl:equivalentClass <http://sigkdd#Author> .
+
+<http://cmt#Conference> owl:equivalentClass <http://sigkdd#Conference> .
+
+<http://cmt#Document> owl:equivalentClass <http://sigkdd#Document> .
+
+<http://cmt#Paper> owl:equivalentClass <http://sigkdd#Paper> .
+
+<http://cmt#Person> owl:equivalentClass <http://sigkdd#Person> .
+
+<http://cmt#Review> owl:equivalentClass <http://sigkdd#Review> .
+
+<http://cmt#date> rdfs:subPropertyOf <http://sigkdd#Date> .
+
+<http://cmt#name> rdfs:subPropertyOf <http://sigkdd#Name> .
+

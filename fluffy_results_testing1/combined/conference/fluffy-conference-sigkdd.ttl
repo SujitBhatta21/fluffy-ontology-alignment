@@ -1,0 +1,53 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://conference#Abstract> owl:equivalentClass <http://sigkdd#Abstract> .
+
+<http://conference#Chair> rdfs:subClassOf <http://sigkdd#General_Chair> .
+
+<http://conference#Committee> rdfs:subClassOf <http://sigkdd#Organizing_Committee>,
+        <http://sigkdd#Program_Committee> ;
+    owl:equivalentClass <http://sigkdd#Committee> .
+
+<http://conference#Committee_member> owl:equivalentClass <http://sigkdd#Committee>,
+        <http://sigkdd#Organizing_Committee_member>,
+        <http://sigkdd#Program_Committee_member> .
+
+<http://conference#Conference> rdfs:subClassOf <http://sigkdd#Conference_hall> ;
+    owl:equivalentClass <http://sigkdd#Conference> .
+
+<http://conference#Conference_part> rdfs:subClassOf <http://sigkdd#Conference_hall> ;
+    owl:equivalentClass <http://sigkdd#Conference> .
+
+<http://conference#Conference_participant> rdfs:subClassOf <http://sigkdd#Conference> .
+
+<http://conference#Conference_www> owl:equivalentClass <http://sigkdd#Conference>,
+        <http://sigkdd#Conference_hall> .
+
+<http://conference#Extended_abstract> rdfs:subClassOf <http://sigkdd#Abstract> .
+
+<http://conference#Invited_speaker> owl:equivalentClass <http://sigkdd#Invited_Speaker> .
+
+<http://conference#Invited_talk> owl:equivalentClass <http://sigkdd#Invited_Speaker> .
+
+<http://conference#Organizing_committee> rdfs:subClassOf <http://sigkdd#Committee> ;
+    owl:equivalentClass <http://sigkdd#Organizing_Committee>,
+        <http://sigkdd#Organizing_Committee_member> .
+
+<http://conference#Paper> owl:equivalentClass <http://sigkdd#Paper> .
+
+<http://conference#Person> owl:equivalentClass <http://sigkdd#Person> .
+
+<http://conference#Program_committee> rdfs:subClassOf <http://sigkdd#Committee> ;
+    owl:equivalentClass <http://sigkdd#Program_Committee>,
+        <http://sigkdd#Program_Committee_member> .
+
+<http://conference#Review> owl:equivalentClass <http://sigkdd#Review> .
+
+<http://conference#Reviewer> owl:equivalentClass <http://sigkdd#Review> .
+
+<http://conference#Steering_committee> rdfs:subClassOf <http://sigkdd#Committee>,
+        <http://sigkdd#Organizing_Committee> .
+
+<http://conference#gives_presentations> rdfs:subPropertyOf <http://sigkdd#presentationed_by> .
+

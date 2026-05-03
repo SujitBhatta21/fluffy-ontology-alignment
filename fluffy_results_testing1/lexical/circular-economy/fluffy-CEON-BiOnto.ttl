@@ -1,0 +1,158 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://qudt.org/schema/qudt/Quantity> owl:equivalentClass <http://ontorion.com/namespace#Quantity> .
+
+<http://qudt.org/schema/qudt/QuantityKind> owl:equivalentClass <http://ontorion.com/namespace#Quantity> .
+
+<http://qudt.org/schema/qudt/QuantityValue> owl:equivalentClass <http://ontorion.com/namespace#Quantity> .
+
+<http://qudt.org/schema/qudt/hasUnit> rdfs:subPropertyOf <http://ontorion.com/namespace#has> .
+
+<http://w3id.org/CEON/ontology/actor/ManufacturingResource> owl:equivalentClass <http://ontorion.com/namespace#Manufacturing> .
+
+<http://w3id.org/CEON/ontology/actor/Person> owl:equivalentClass <http://ontorion.com/namespace#Person> .
+
+<http://w3id.org/CEON/ontology/actor/ProcessParticipation> rdfs:subClassOf <http://ontorion.com/namespace#Participation>,
+        <http://ontorion.com/namespace#Proces> .
+
+<http://w3id.org/CEON/ontology/actorODP/Infrastructure> owl:equivalentClass <http://ontorion.com/namespace#Infrastructure> .
+
+<http://w3id.org/CEON/ontology/actorODP/Participation> owl:equivalentClass <http://ontorion.com/namespace#Participation> .
+
+<http://w3id.org/CEON/ontology/actorODP/ResourceParticipation> rdfs:subClassOf <http://ontorion.com/namespace#Participation>,
+        <http://ontorion.com/namespace#Resource> .
+
+<http://w3id.org/CEON/ontology/actorODP/ResourceRelation> rdfs:subClassOf <http://ontorion.com/namespace#Relation>,
+        <http://ontorion.com/namespace#Resource> .
+
+<http://w3id.org/CEON/ontology/cvn/CircularStrategy> rdfs:subClassOf <http://ontorion.com/namespace#Strategy> .
+
+<http://w3id.org/CEON/ontology/energy/Biofuel> owl:equivalentClass <http://ontorion.com/namespace#Biofuel> .
+
+<http://w3id.org/CEON/ontology/energy/Biomass> owl:equivalentClass <http://ontorion.com/namespace#Biomas> .
+
+<http://w3id.org/CEON/ontology/energy/Coal> owl:equivalentClass <http://ontorion.com/namespace#Coal> .
+
+<http://w3id.org/CEON/ontology/energy/Energy> owl:equivalentClass <http://ontorion.com/namespace#Energy> .
+
+<http://w3id.org/CEON/ontology/energy/EnergyComposition> rdfs:subClassOf <http://ontorion.com/namespace#Energy> .
+
+<http://w3id.org/CEON/ontology/energy/EnergyConversion> rdfs:subClassOf <http://ontorion.com/namespace#Energy> .
+
+<http://w3id.org/CEON/ontology/energy/EnergyInfrastructure> rdfs:subClassOf <http://ontorion.com/namespace#Energy> ;
+    owl:equivalentClass <http://ontorion.com/namespace#Infrastructure> .
+
+<http://w3id.org/CEON/ontology/energy/EnergySource> rdfs:subClassOf <http://ontorion.com/namespace#Energy> .
+
+<http://w3id.org/CEON/ontology/energy/Petroleum> owl:equivalentClass <http://ontorion.com/namespace#Petroleum> .
+
+<http://w3id.org/CEON/ontology/location/hasCity> rdfs:subPropertyOf <http://ontorion.com/namespace#has> .
+
+<http://w3id.org/CEON/ontology/material/Cellulose> owl:equivalentClass <http://ontorion.com/namespace#Cellulose> .
+
+<http://w3id.org/CEON/ontology/material/Iron> owl:equivalentClass <http://ontorion.com/namespace#Iron> .
+
+<http://w3id.org/CEON/ontology/material/Material> owl:equivalentClass <http://ontorion.com/namespace#Material> .
+
+<http://w3id.org/CEON/ontology/material/MaterialComponent> rdfs:subClassOf <http://ontorion.com/namespace#Material> .
+
+<http://w3id.org/CEON/ontology/material/Nickel> owl:equivalentClass <http://ontorion.com/namespace#Nickel> .
+
+<http://w3id.org/CEON/ontology/process/Catalyst> owl:equivalentClass <http://ontorion.com/namespace#Catalyst> .
+
+<http://w3id.org/CEON/ontology/process/ChangeResourceProcess> rdfs:subClassOf <http://ontorion.com/namespace#Change> .
+
+<http://w3id.org/CEON/ontology/process/ContactProcess> rdfs:subClassOf <http://ontorion.com/namespace#Proces> .
+
+<http://w3id.org/CEON/ontology/process/ManufacturingProcess> owl:equivalentClass <http://ontorion.com/namespace#Manufacturing> .
+
+<http://w3id.org/CEON/ontology/process/OffsetProcess> rdfs:subClassOf <http://ontorion.com/namespace#Proces> .
+
+<http://w3id.org/CEON/ontology/process/ProductionProcess> rdfs:subClassOf <http://ontorion.com/namespace#Proces> ;
+    owl:equivalentClass <http://ontorion.com/namespace#Production> .
+
+<http://w3id.org/CEON/ontology/process/RecycleProcess> rdfs:subClassOf <http://ontorion.com/namespace#Proces> .
+
+<http://w3id.org/CEON/ontology/process/RemoveProcess> rdfs:subClassOf <http://ontorion.com/namespace#Proces> .
+
+<http://w3id.org/CEON/ontology/process/RemoveResourceProcess> rdfs:subClassOf <http://ontorion.com/namespace#Resource> .
+
+<http://w3id.org/CEON/ontology/process/RepairProcess> rdfs:subClassOf <http://ontorion.com/namespace#Proces> .
+
+<http://w3id.org/CEON/ontology/process/ResellProcess> rdfs:subClassOf <http://ontorion.com/namespace#Proces> .
+
+<http://w3id.org/CEON/ontology/process/ReuseProcess> rdfs:subClassOf <http://ontorion.com/namespace#Proces>,
+        <http://ontorion.com/namespace#Reuse> .
+
+<http://w3id.org/CEON/ontology/process/ServiceProcess> rdfs:subClassOf <http://ontorion.com/namespace#Proces>,
+        <http://ontorion.com/namespace#Service> .
+
+<http://w3id.org/CEON/ontology/process/producesCO2> owl:equivalentProperty <http://ontorion.com/namespace#produces> .
+
+<http://w3id.org/CEON/ontology/process/usesCatalyst> rdfs:subPropertyOf <http://ontorion.com/namespace#uses> .
+
+<http://w3id.org/CEON/ontology/processODP/Event> owl:equivalentClass <http://ontorion.com/namespace#Event> .
+
+<http://w3id.org/CEON/ontology/processODP/Plan> owl:equivalentClass <http://ontorion.com/namespace#Plan> .
+
+<http://w3id.org/CEON/ontology/processODP/PlanExecution> rdfs:subClassOf <http://ontorion.com/namespace#Plan> .
+
+<http://w3id.org/CEON/ontology/processODP/Process> owl:equivalentClass <http://ontorion.com/namespace#Proces> .
+
+<http://w3id.org/CEON/ontology/processODP/hasInput> rdfs:subPropertyOf <http://ontorion.com/namespace#has> .
+
+<http://w3id.org/CEON/ontology/processODP/hasPart> rdfs:subPropertyOf <http://ontorion.com/namespace#has> .
+
+<http://w3id.org/CEON/ontology/product/MatterComposition> rdfs:subClassOf <http://ontorion.com/namespace#Matter> .
+
+<http://w3id.org/CEON/ontology/product/Product> owl:equivalentClass <http://ontorion.com/namespace#Product> .
+
+<http://w3id.org/CEON/ontology/product/ProductComposition> rdfs:subClassOf <http://ontorion.com/namespace#Product> .
+
+<http://w3id.org/CEON/ontology/product/ProductObjectComposition> rdfs:subClassOf <http://ontorion.com/namespace#Product> .
+
+<http://w3id.org/CEON/ontology/product/ProductionLocation> owl:equivalentClass <http://ontorion.com/namespace#Production> .
+
+<http://w3id.org/CEON/ontology/product/Regulation> owl:equivalentClass <http://ontorion.com/namespace#Regulation> .
+
+<http://w3id.org/CEON/ontology/product/hasBrand> rdfs:subPropertyOf <http://ontorion.com/namespace#has> .
+
+<http://w3id.org/CEON/ontology/quantity/QuantityInterval> rdfs:subClassOf <http://ontorion.com/namespace#Quantity> .
+
+<http://w3id.org/CEON/ontology/quantity/hasPrice> rdfs:subPropertyOf <http://ontorion.com/namespace#has> .
+
+<http://w3id.org/CEON/ontology/quantity/hasProcessCost> rdfs:subPropertyOf <http://ontorion.com/namespace#hasProcess> .
+
+<http://w3id.org/CEON/ontology/quantity/hasWidth> rdfs:subPropertyOf <http://ontorion.com/namespace#has> .
+
+<http://w3id.org/CEON/ontology/resourceODP/Information> owl:equivalentClass <http://ontorion.com/namespace#Information> .
+
+<http://w3id.org/CEON/ontology/resourceODP/Matter> owl:equivalentClass <http://ontorion.com/namespace#Matter> .
+
+<http://w3id.org/CEON/ontology/resourceODP/Resource> owl:equivalentClass <http://ontorion.com/namespace#Resource> .
+
+<http://w3id.org/CEON/ontology/resourceODP/ResourceCondition> rdfs:subClassOf <http://ontorion.com/namespace#Resource> .
+
+<http://w3id.org/CEON/ontology/resourceODP/ResourceProperty> rdfs:subClassOf <http://ontorion.com/namespace#Resource> .
+
+<http://w3id.org/CEON/ontology/resourceODP/ResourceQuality> rdfs:subClassOf <http://ontorion.com/namespace#Quality> ;
+    owl:equivalentClass <http://ontorion.com/namespace#Resource> .
+
+<http://w3id.org/CEON/ontology/resourceODP/containsInformation> rdfs:subPropertyOf <http://ontorion.com/namespace#contains> .
+
+<http://w3id.org/CEON/ontology/resourceODP/hasBatch> rdfs:subPropertyOf <http://ontorion.com/namespace#has> .
+
+<http://w3id.org/CEON/ontology/resourceODP/hasPart> rdfs:subPropertyOf <http://ontorion.com/namespace#has> .
+
+<http://w3id.org/CEON/ontology/statement/ProductCompositionStatement> rdfs:subClassOf <http://ontorion.com/namespace#Product> .
+
+<http://w3id.org/CEON/ontology/statement/RecyclingStatement> rdfs:subClassOf <http://ontorion.com/namespace#Recycling> .
+
+<http://w3id.org/CEON/ontology/value/ValueParticipation> owl:equivalentClass <http://ontorion.com/namespace#Participation> .
+
+<http://w3id.org/CEON/ontology/value/ValueParticipationRole> rdfs:subClassOf <http://ontorion.com/namespace#Participation> .
+
+prov:Entity owl:equivalentClass <http://ontorion.com/namespace#Entity> .
+

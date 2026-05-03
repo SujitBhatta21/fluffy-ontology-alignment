@@ -1,0 +1,26 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+<http://conference#Abstract> owl:equivalentClass <http://ekaw#Abstract> .
+
+<http://conference#Conference> owl:equivalentClass <http://ekaw#Conference> .
+
+<http://conference#Conference_participant> owl:equivalentClass <http://ekaw#Conference_Participant> .
+
+<http://conference#Conference_proceedings> owl:equivalentClass <http://ekaw#Conference_Proceedings> .
+
+<http://conference#Invited_speaker> owl:equivalentClass <http://ekaw#Invited_Speaker> .
+
+<http://conference#Invited_talk> owl:equivalentClass <http://ekaw#Invited_Talk> .
+
+<http://conference#Paper> owl:equivalentClass <http://ekaw#Paper> .
+
+<http://conference#Person> owl:equivalentClass <http://ekaw#Person> .
+
+<http://conference#Review> owl:equivalentClass <http://ekaw#Review> .
+
+<http://conference#Track> owl:equivalentClass <http://ekaw#Track> .
+
+<http://conference#Tutorial> owl:equivalentClass <http://ekaw#Tutorial> .
+
+<http://conference#Workshop> owl:equivalentClass <http://ekaw#Workshop> .
+

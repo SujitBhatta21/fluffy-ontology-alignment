@@ -1,0 +1,18 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+<http://conference#Conference> owl:equivalentClass <http://confOf#Conference> .
+
+<http://conference#Organization> owl:equivalentClass <http://confOf#Organization> .
+
+<http://conference#Paper> owl:equivalentClass <http://confOf#Paper> .
+
+<http://conference#Person> owl:equivalentClass <http://confOf#Person> .
+
+<http://conference#Poster> owl:equivalentClass <http://confOf#Poster> .
+
+<http://conference#Topic> owl:equivalentClass <http://confOf#Topic> .
+
+<http://conference#Tutorial> owl:equivalentClass <http://confOf#Tutorial> .
+
+<http://conference#Workshop> owl:equivalentClass <http://confOf#Workshop> .
+

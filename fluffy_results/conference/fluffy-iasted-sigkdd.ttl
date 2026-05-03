@@ -1,0 +1,86 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://iasted#Author> owl:equivalentClass <http://sigkdd#Author> .
+
+<http://iasted#Conference_building> rdfs:subClassOf <http://sigkdd#Conference>,
+        <http://sigkdd#Conference_hall> .
+
+<http://iasted#Conference_city> owl:equivalentClass <http://sigkdd#Conference>,
+        <http://sigkdd#Conference_hall> .
+
+<http://iasted#Conference_hall> rdfs:subClassOf <http://sigkdd#Conference> ;
+    owl:equivalentClass <http://sigkdd#Conference_hall> .
+
+<http://iasted#Conference_hotel> rdfs:subClassOf <http://sigkdd#Hotel> ;
+    owl:equivalentClass <http://sigkdd#Conference_hall> .
+
+<http://iasted#Conference_restaurant> rdfs:subClassOf <http://sigkdd#Conference_hall> .
+
+<http://iasted#Conference_state> owl:equivalentClass <http://sigkdd#Conference>,
+        <http://sigkdd#Conference_hall> .
+
+<http://iasted#Deadline> owl:equivalentClass <http://sigkdd#Deadline> .
+
+<http://iasted#Document> owl:equivalentClass <http://sigkdd#Document> .
+
+<http://iasted#Double_hotel_room> rdfs:subClassOf <http://sigkdd#Hotel> .
+
+<http://iasted#Fee> rdfs:subClassOf <http://sigkdd#Registration_fee> ;
+    owl:equivalentClass <http://sigkdd#Fee> .
+
+<http://iasted#Hotel_room> owl:equivalentClass <http://sigkdd#Hotel> .
+
+<http://iasted#Listener> owl:equivalentClass <http://sigkdd#Listener> .
+
+<http://iasted#Main_office> owl:equivalentClass <http://sigkdd#Main_office> .
+
+<http://iasted#Memeber_registration_fee> owl:equivalentClass <http://sigkdd#Registration_fee> .
+
+<http://iasted#Non_speaker> owl:equivalentClass <http://sigkdd#Speaker> .
+
+<http://iasted#Nonauthor_registration_fee> owl:equivalentClass <http://sigkdd#Registration_fee> .
+
+<http://iasted#Nonmember_registration_fee> owl:equivalentClass <http://sigkdd#Registration_fee> .
+
+<http://iasted#One_conference_day> rdfs:subClassOf <http://sigkdd#Conference> .
+
+<http://iasted#Person> owl:equivalentClass <http://sigkdd#Person> .
+
+<http://iasted#Place> owl:equivalentClass <http://sigkdd#Place> .
+
+<http://iasted#Registration> rdfs:subClassOf <http://sigkdd#Registration_Student> .
+
+<http://iasted#Registration_fee> rdfs:subClassOf <http://sigkdd#Fee> ;
+    owl:equivalentClass <http://sigkdd#Registration_fee> .
+
+<http://iasted#Review> owl:equivalentClass <http://sigkdd#Review> .
+
+<http://iasted#Reviewer> owl:equivalentClass <http://sigkdd#Review> .
+
+<http://iasted#Single_hotel_room> owl:equivalentClass <http://sigkdd#Hotel> .
+
+<http://iasted#Speaker> owl:equivalentClass <http://sigkdd#Speaker> .
+
+<http://iasted#Sponzorship> owl:equivalentClass <http://sigkdd#Sponzor> .
+
+<http://iasted#Student_registration_fee> rdfs:subClassOf <http://sigkdd#Registration_Student> ;
+    owl:equivalentClass <http://sigkdd#Registration_fee> .
+
+<http://iasted#Submissions_deadline> owl:equivalentClass <http://sigkdd#Deadline_Abstract_Submission>,
+        <http://sigkdd#Deadline_Paper_Submission> .
+
+<http://iasted#is_designed_for> rdfs:subPropertyOf <http://sigkdd#designed_by> .
+
+<http://iasted#is_paid_by> owl:equivalentProperty <http://sigkdd#payed_by> .
+
+<http://iasted#is_paid_for> rdfs:subPropertyOf <http://sigkdd#payed_by> .
+
+<http://iasted#is_paid_in> rdfs:subPropertyOf <http://sigkdd#payed_by> .
+
+<http://iasted#is_paid_with> owl:equivalentProperty <http://sigkdd#payed_by> .
+
+<http://iasted#obtain> owl:equivalentProperty <http://sigkdd#obtain> .
+
+<http://iasted#pay> owl:equivalentProperty <http://sigkdd#pay> .
+

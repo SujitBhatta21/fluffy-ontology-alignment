@@ -1,0 +1,14 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://confOf#Author> owl:equivalentClass <http://sigkdd#Author> .
+
+<http://confOf#Chair_PC> rdfs:subClassOf <http://sigkdd#Program_Chair> .
+
+<http://confOf#Conference> rdfs:subClassOf <http://sigkdd#Conference_hall> ;
+    owl:equivalentClass <http://sigkdd#Conference> .
+
+<http://confOf#Paper> owl:equivalentClass <http://sigkdd#Paper> .
+
+<http://confOf#Person> owl:equivalentClass <http://sigkdd#Person> .
+

@@ -1,0 +1,18 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+<http://conference#Conference> owl:equivalentClass <http://edas#Conference> .
+
+<http://conference#Organization> owl:equivalentClass <http://edas#Organization> .
+
+<http://conference#Paper> owl:equivalentClass <http://edas#Paper> .
+
+<http://conference#Person> owl:equivalentClass <http://edas#Person> .
+
+<http://conference#Review> owl:equivalentClass <http://edas#Review> .
+
+<http://conference#Reviewer> owl:equivalentClass <http://edas#Reviewer> .
+
+<http://conference#Topic> owl:equivalentClass <http://edas#Topic> .
+
+<http://conference#Workshop> owl:equivalentClass <http://edas#Workshop> .
+

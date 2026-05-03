@@ -1,0 +1,10 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+<http://confOf#Author> owl:equivalentClass <http://iasted#Author> .
+
+<http://confOf#City> owl:equivalentClass <http://iasted#City> .
+
+<http://confOf#Person> owl:equivalentClass <http://iasted#Person> .
+
+<http://confOf#Tutorial> owl:equivalentClass <http://iasted#Tutorial> .
+
