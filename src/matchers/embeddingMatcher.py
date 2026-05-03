@@ -35,8 +35,6 @@ def embeddingMatcher(o1, o2, threshold=0.90):
         entities1 = list(o1.getClasses())
         entities2 = list(o2.getClasses())
 
-        print(f"entity1: {entities1}")
-
         labels1 = [" ".join(o1.getRDFSLabelsForEntity(e)) for e in entities1]
         labels2 = [" ".join(o2.getRDFSLabelsForEntity(e)) for e in entities2]
 
@@ -99,7 +97,7 @@ def embeddingMatcherScaled(o1, o2, threshold=0.90, top_k=10):
                 ent2 = entities2[match['corpus_id']]
                 score = match['score']
                 if score >= threshold:
-                    print(f"{ent1.name} <-> {ent2.name} : {match['score']:.3f} : {match['corpus_id']}")
+                    # print(f"{ent1.name} <-> {ent2.name} : {match['score']:.3f} : {match['corpus_id']}")
                     mappings.append((ent1.iri, predicate, ent2.iri))
                 elif score >= (threshold - 0.05): # Sub-threshold for sub-class & sub-property
                     mappings.append((ent1.iri, subPredicate, ent2.iri)) if subPredicate != OWL.sameAs else ...
