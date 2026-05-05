@@ -1,0 +1,139 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/%27> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/%27> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/class> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/class>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/class1>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/subclass> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/clear> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/clear> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/compacttoc> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/compacttoc> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/dis> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/dis> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/disambiguation> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/disambig>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/disambiguate1> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/disambiguation_link> rdfs:subClassOf <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/disambiguate1> ;
+    owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/disambig> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/disambiguation_page> rdfs:subClassOf <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/disambig> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/ds9> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/ds9> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/e> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/e> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/ent> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/ent> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/ep_disambiguation> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/ep_disambig> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/film> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/film> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/hms> rdfs:subClassOf <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/uss> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/iks> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/iks> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/iss> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/iss> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/m> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/m> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/mb> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/mb> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/mbeta> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/mbeta> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/mbeta-quote> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/mbeta> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/mbeta-title> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/mbeta> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/merge_with> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/merge> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/novel_nav> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/novel> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/orionpress> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/orion> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/planet_ordinals> rdfs:subClassOf <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/planet_info>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/planet_info1> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/real_world> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/realworld> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/sidebar_comic_series> rdfs:subClassOf <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/sidebar_species> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/sidebar_novel_series> rdfs:subClassOf <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/sidebar_species> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/sidebar_series> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/sidebar_species> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/sidebar_species> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/sidebar_species> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/sidebar_species_xindi> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/sidebar_species> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/sidebar_star_system> rdfs:subClassOf <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/starship-sidebar>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/starship-sidebar-advanced> ;
+    owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/starbase-sidebar> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/sidebar_starship> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/starship-sidebar>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/starship-sidebar-advanced> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/sidebar_starship_class> rdfs:subClassOf <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/abbé_class_starships>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/byrd_class_starships>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/d5_class_starships>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/d9_class_starships>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/larson_class_starships>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/luna_class_starships>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/nx_class_starships>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/surak_class_starships> ;
+    owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/starship-class>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/starship-sidebar>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/starship-sidebar-advanced> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/ss> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/ss> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/starfleet_personnel> rdfs:subClassOf <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/starfleet_rank_eras> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/stc> rdfs:subClassOf <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/stmw>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/stnv>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/stp> ;
+    owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/stls> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/stm> rdfs:subClassOf <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/stls>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/stp> ;
+    owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/stmw> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/stowiki> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/stowiki> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/stt> rdfs:subClassOf <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/stag>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/stls>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/stmw> ;
+    owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/stne>,
+        <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/stp> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/stub-production> rdfs:subClassOf <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/stub> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/tas> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/tas> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/timeline_nav> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/timeline> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/tng> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/tng> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/tng-r> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/tng> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/tng_nav> rdfs:subClassOf <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/tng> ;
+    owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/tng> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/tos> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/tos> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/uss> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/uss> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/voi> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/voy> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/voy> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/voy> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/w> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/w> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/wikipedia> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/wikipedia> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/wikipedia-title> owl:equivalentClass <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/wikipedia> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/wt> rdfs:subClassOf <http://dbkwik.webdatacommons.org/stexpanded.wikia.com/class/w> .
+

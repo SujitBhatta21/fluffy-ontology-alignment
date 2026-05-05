@@ -1,0 +1,35 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/card_game> rdfs:subClassOf <http://dbkwik.webdatacommons.org/swg.wikia.com/class/game> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/character> owl:equivalentClass <http://dbkwik.webdatacommons.org/swg.wikia.com/class/character> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/cleanup> owl:equivalentClass <http://dbkwik.webdatacommons.org/swg.wikia.com/class/cleanup> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/disambig> owl:equivalentClass <http://dbkwik.webdatacommons.org/swg.wikia.com/class/disambig> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/droid> owl:equivalentClass <http://dbkwik.webdatacommons.org/swg.wikia.com/class/droid> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/droid_series> rdfs:subClassOf <http://dbkwik.webdatacommons.org/swg.wikia.com/class/droid> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/game> rdfs:subClassOf <http://dbkwik.webdatacommons.org/swg.wikia.com/class/game> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/location> owl:equivalentClass <http://dbkwik.webdatacommons.org/swg.wikia.com/class/location_stub> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/main> owl:equivalentClass <http://dbkwik.webdatacommons.org/swg.wikia.com/class/main> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/quote> owl:equivalentClass <http://dbkwik.webdatacommons.org/swg.wikia.com/class/quote> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/sector> owl:equivalentClass <http://dbkwik.webdatacommons.org/swg.wikia.com/class/sector_link> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/ship_series> rdfs:subClassOf <http://dbkwik.webdatacommons.org/swg.wikia.com/class/ship> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/starship_class> owl:equivalentClass <http://dbkwik.webdatacommons.org/swg.wikia.com/class/starship> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/stub> owl:equivalentClass <http://dbkwik.webdatacommons.org/swg.wikia.com/class/stub> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/weapon> owl:equivalentClass <http://dbkwik.webdatacommons.org/swg.wikia.com/class/weapon> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/youmay> owl:equivalentClass <http://dbkwik.webdatacommons.org/swg.wikia.com/class/youmay> .
+

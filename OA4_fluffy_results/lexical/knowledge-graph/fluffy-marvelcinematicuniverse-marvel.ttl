@@ -1,0 +1,31 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://dbkwik.webdatacommons.org/marvelcinematicuniverse.wikia.com/class/character> owl:equivalentClass <http://dbkwik.webdatacommons.org/marvel.wikia.com/class/character>,
+        <http://dbkwik.webdatacommons.org/marvel.wikia.com/class/character_images> .
+
+<http://dbkwik.webdatacommons.org/marvelcinematicuniverse.wikia.com/class/clear> owl:equivalentClass <http://dbkwik.webdatacommons.org/marvel.wikia.com/class/clear> .
+
+<http://dbkwik.webdatacommons.org/marvelcinematicuniverse.wikia.com/class/comic> rdfs:subClassOf <http://dbkwik.webdatacommons.org/marvel.wikia.com/class/comic_disambig>,
+        <http://dbkwik.webdatacommons.org/marvel.wikia.com/class/comic_list_no_dpl> ;
+    owl:equivalentClass <http://dbkwik.webdatacommons.org/marvel.wikia.com/class/comic_list>,
+        <http://dbkwik.webdatacommons.org/marvel.wikia.com/class/comic_toc> .
+
+<http://dbkwik.webdatacommons.org/marvelcinematicuniverse.wikia.com/class/delete> owl:equivalentClass <http://dbkwik.webdatacommons.org/marvel.wikia.com/class/delete> .
+
+<http://dbkwik.webdatacommons.org/marvelcinematicuniverse.wikia.com/class/disambig> rdfs:subClassOf <http://dbkwik.webdatacommons.org/marvel.wikia.com/class/comic_disambig> ;
+    owl:equivalentClass <http://dbkwik.webdatacommons.org/marvel.wikia.com/class/disambig> .
+
+<http://dbkwik.webdatacommons.org/marvelcinematicuniverse.wikia.com/class/item> rdfs:subClassOf <http://dbkwik.webdatacommons.org/marvel.wikia.com/class/item_images> .
+
+<http://dbkwik.webdatacommons.org/marvelcinematicuniverse.wikia.com/class/marvel> rdfs:subClassOf <http://dbkwik.webdatacommons.org/marvel.wikia.com/class/marvel_dc_crossovers>,
+        <http://dbkwik.webdatacommons.org/marvel.wikia.com/class/marvel_movies> .
+
+<http://dbkwik.webdatacommons.org/marvelcinematicuniverse.wikia.com/class/quote> owl:equivalentClass <http://dbkwik.webdatacommons.org/marvel.wikia.com/class/quote> .
+
+<http://dbkwik.webdatacommons.org/marvelcinematicuniverse.wikia.com/class/reflist> owl:equivalentClass <http://dbkwik.webdatacommons.org/marvel.wikia.com/class/reflist> .
+
+<http://dbkwik.webdatacommons.org/marvelcinematicuniverse.wikia.com/class/wp> owl:equivalentClass <http://dbkwik.webdatacommons.org/marvel.wikia.com/class/wp> .
+
+<http://dbkwik.webdatacommons.org/marvelcinematicuniverse.wikia.com/class/youtube> owl:equivalentClass <http://dbkwik.webdatacommons.org/marvel.wikia.com/class/youtube> .
+

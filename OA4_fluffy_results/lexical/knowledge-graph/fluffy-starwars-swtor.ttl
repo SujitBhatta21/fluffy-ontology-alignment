@@ -1,0 +1,60 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/app> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/app> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/battle> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/battle> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/c> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/c> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/character> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/character> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/cleanup> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/cleanup> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/credits> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/credits> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/delete> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/delete> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/disambig> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/disambig> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/holonet> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/holonet> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/location> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/location> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/main> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/main> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/media> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/media> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/merge> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/merge> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/mission> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/mission> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/planet> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/planet> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/quote> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/quote> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/reflist> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/reflist> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/space_station> rdfs:subClassOf <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/space_battle> ;
+    owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/space_station> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/species> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/species> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/starship_class> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/starship> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/structure> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/structure> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/stub> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/stub> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/succession_box> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/succession_box> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/title> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/title> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/war> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/war> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/weapon> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/weapon> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/year> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/year> .
+
+<http://dbkwik.webdatacommons.org/starwars.wikia.com/class/youmay> owl:equivalentClass <http://dbkwik.webdatacommons.org/swtor.wikia.com/class/youmay> .
+

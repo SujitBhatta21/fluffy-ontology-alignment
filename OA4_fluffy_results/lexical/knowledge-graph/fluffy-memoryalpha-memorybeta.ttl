@@ -1,0 +1,61 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/%27> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/%27> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/class> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/class> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/comic_nav> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/comic> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/compacttoc> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/compacttoc> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/dis> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/dis> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/dislk> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/dislk> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/ds9> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/ds9> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/e> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/e> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/greek> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/greek> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/iks> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/iks> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/iss> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/iss> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/m> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/m> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/mu> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/mu> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/novel_nav> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/novel> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/planet_ordinals> rdfs:subClassOf <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/planet> ;
+    owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/planet_ordinals> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/sidebar_comic_series> rdfs:subClassOf <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/comic_series> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/sidebar_military_conflict> rdfs:subClassOf <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/military_conflict> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/sidebar_novel_series> rdfs:subClassOf <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/novel_series> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/sidebar_starship_class> rdfs:subClassOf <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/starship_class> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/st> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/st> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/starfleet_personnel> rdfs:subClassOf <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/starfleet_rank_eras> ;
+    owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/starfleet_personnel_deaths> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/timeline_nav> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/timeline> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/tng> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/tng> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/tng_nav> rdfs:subClassOf <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/tng> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/tos> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/tos> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/uss> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/uss> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/w> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/w> .
+
+<http://dbkwik.webdatacommons.org/memory-alpha.wikia.com/class/wikipedia> owl:equivalentClass <http://dbkwik.webdatacommons.org/memory-beta.wikia.com/class/wikipedia> .
+
