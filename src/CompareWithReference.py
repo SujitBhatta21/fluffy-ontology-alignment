@@ -4,7 +4,7 @@ Precision and Recall code sourced from Lab 5.
 from rdflib import Graph
 
 
-def compareWithReference(reference_mappings_file, system_mappings_file):
+def compareWithReference(reference_mappings_file, system_mappings_file, evalPrint=True):
     ref_mappings = Graph()
     ref_mappings.parse(reference_mappings_file, format="ttl")
     
@@ -37,8 +37,11 @@ def compareWithReference(reference_mappings_file, system_mappings_file):
     precision = tp/(tp+fp) if (tp+fp) > 0 else 0
     recall = tp/(tp+fn) if (tp+fn) > 0 else 0
     f_score = (2*precision*recall)/(precision+recall) if (precision+recall) > 0 else 0
-    print("Comparing '" + system_mappings_file + "' with '" + reference_mappings_file)
-    print("\tPrecision: " + str(precision))
-    print("\tRecall: " + str(recall))
-    print("\tF-Score: " + str(f_score))
+
+    if evalPrint:
+        print("Comparing '" + system_mappings_file + "' with '" + reference_mappings_file)
+        print("\tPrecision: " + str(precision))
+        print("\tRecall: " + str(recall))
+        print("\tF-Score: " + str(f_score))
+
     return precision, recall, f_score
