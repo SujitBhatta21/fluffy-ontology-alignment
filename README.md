@@ -20,7 +20,7 @@
 6. [OA3 - Cross-Ontology SPARQL Query](#oa3---cross-ontology-sparql-query)
 7. [OA4 - OAEI Evaluation Results](#oa4---oaei-evaluation-results)
 8. [AI Usage Summary](#ai-usage-summary)
-9. [Reuse Summary](#reuse-summary)
+9. [Reuse Summary and Further Improvements](#reuse-summary-and-further-improvements)
 
 ---
 
@@ -42,7 +42,7 @@ Fluffy is an ontology alignment system that combines **lexical** and **embedding
 │   ├── CompareWithReference.py     # Precision/Recall/F-score evaluator
 │   ├── FluffyTimeOperation.py      # Timeout wrapper for long-running tasks
 │   ├── isub.py                     # Substring similarity implementation
-│   ├── ProjectFluffySingle.ipynb               # Main single-pair alignment notebook
+│   ├── ProjectFluffySingle.ipynb   # Main single-pair alignment notebook
 │   └── ProjectFluffyBatch.ipynb    # Batch evaluation notebook (OA4)
 ├── alignments/
 │   ├── oa2/                        # OA2 alignment output
@@ -55,7 +55,7 @@ Fluffy is an ontology alignment system that combines **lexical** and **embedding
 │       ├── evaluation_results_embedding.csv
 │       └── evaluation_results_combined.csv
 ├── sparql/
-│   └── oa3_query.sparql            # SPARQL query for OA3
+│   └── oa3_query.sparql            # SPARQL query for OA3 (copy from oa3_local_query_runner.py)
 ├── OAEI-INM713-IN3067/             # Reference alignments (not included in repo file is too large)
 ├── data/                           # CW1 ontology and web.pokemon ontology
 └── requirements.txt
@@ -95,16 +95,16 @@ Open `src/ProjectFluffyBatch.ipynb` and set `DATASET_ROOT` and `OUTPUT_ROOT` at 
 
 The system implements three matching approaches that map to the four OA1 sub-criteria:
 
-| Sub-criterion             | Implementation                       |
-| ------------------------- | ------------------------------------ |
-| One basic technique (10%) | Lexical matching via ISUB            |
-| Combine techniques (10%)  | Union of lexical + embedding outputs |
-| Scalability (10%)         | `Scaled` variants of both matchers   |
-| Advanced technique (30%)  | Sentence-BERT embeddings             |
+| Sub-criterion             | Implementation                             |
+| ------------------------- | ------------------------------------------ |
+| One basic technique (10%) | Lexical matching via ISUB                  |
+| Combine techniques (10%)  | Union of lexical + SBERT embedding outputs |
+| Scalability (10%)         | `Scaled` variants of both matchers         |
+| Advanced technique (30%)  | Sentence-BERT embeddings                   |
 
 ### 1. Basic Technique - Lexical Matching (`lexicalMatcher.py`)
 
-The lexical matcher uses the **ISUB substring similarity** metric to compare RDFS labels between ontology entities. For each entity pair, all label combinations are scored; a mapping is emitted as `equivalentClass`/`equivalentProperty` when the score meets the threshold, or as `subClassOf`/`subPropertyOf` at a relaxed sub-threshold (default: `threshold - 0.1`).
+The lexical matcher uses the **ISUB substring similarity** metric to compare RDFS labels between ontology entities. For each entity pair, all label combinations are scored; a mapping is emitted as `equivalentClass`/`equivalentProperty` when the score meets the threshold, or as `subClassOf`/`subPropertyOf` at a relaxed sub-threshold (default: `threshold - 0.1`). Prior to scaling anatomy alignment for mouse and human took more than 30m after scaling ~5mins.
 
 ### 2. Advanced Technique - Sentence-BERT Embedding Matching (`embeddingMatcher.py`)
 
@@ -121,6 +121,8 @@ Both matchers run independently on the same ontology pair. Their outputs are **m
 ### 4. Scalability
 
 Each matcher has a `Scaled` variant to avoid O(n×m) comparison on large ontologies:
+
+> Note: Token based hashing was introduced by AI to me during lab 5 turotial as a scaling approach. Made simple impl not fully fleshed out. Used that as template for my impl.
 
 - **`lexicalMatcherScaled`**: Builds an inverted token index over onto2 labels; for each onto1 entity only candidates sharing at least one token are scored with ISUB. Controlled by `max_per_token` to skip high-frequency stop-token entries (initially set to sys.maxsize later changed to 50 because sys.maxsize was not an improvement but same as unscaled version).
 - **`embeddingMatcherScaled`**: Uses `sentence_transformers.util.semantic_search` (FAISS-backed approximate nearest-neighbour search) to retrieve only the top-k most similar onto2 entities per onto1 entity, replacing the full similarity matrix.
@@ -295,14 +297,20 @@ The following AI tools were used during this project:
 **Google Gemini** was used for following:
 
 - Getting suggestion on what to use for the timeout wrapper(`FluffyTimeOperation.py`) logic either ThreadPoolExecutor or ProcessPoolExecutor. Finalised using ThreadPool because it was adequate for this project scale and didn't require `if __name__=="__main__"` like ProcessPool which is not possible in a .ipynb file.
-- Reviewing and improving comments and docstrings in source files.
 - Helping draft and structure this README (mainly for project hierarchy boilerplate and learning readme syntax)
 
 All algorithmic design decisions: the choice of ISUB for lexical matching, Sentence-BERT model selection, the union-based combination strategy, the token-index scalability approach, and the SPARQL query design - were made independently. All code was written, tested, and understood by the author; AI suggestions were reviewed and adapted rather than used verbatim.
 
 ---
 
-## Reuse Summary
+## Reuse Summary and Further Improvements
+
+REUSED
 
 1. ISUB Lexical Similarity and compareWithReference code was obtained from Lab tutorial 5.
 2. Boilerplate saving ttl files, loading ontologies, parsing SPARKSQL queries were obtained from lab tutorials.
+
+FUTURE IMPROVEMENTS
+
+1. Add custom models for different folder classes. For example have a biology specific model for bio-ml or multi language model for digital-humanities.
+2. Add an advanced combining technique.
