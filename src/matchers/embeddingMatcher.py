@@ -11,11 +11,12 @@ This file uses Sentence-Transformers based on the following research.
   url = "https://arxiv.org/abs/1908.10084",
 }
 DOCUMENTATION: https://sbert.net/index.html 
+
+@author: SujitBhatta21
 """
 
 from rdflib.namespace import OWL, RDFS
 from sentence_transformers import SentenceTransformer
-from AccessEntityLabels import OntologyAccessor
 from sentence_transformers import util
 
 
@@ -32,9 +33,6 @@ def embeddingMatcher(o1, o2, threshold=0.90):
             return
 
         # Getting all labels for both ontologies.
-        entities1 = list(o1.getClasses())
-        entities2 = list(o2.getClasses())
-
         labels1 = [" ".join(o1.getRDFSLabelsForEntity(e)) for e in entities1]
         labels2 = [" ".join(o2.getRDFSLabelsForEntity(e)) for e in entities2]
 
