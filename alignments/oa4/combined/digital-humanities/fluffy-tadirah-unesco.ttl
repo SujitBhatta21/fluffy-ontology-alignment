@@ -1,7 +1,73 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-skos:ConceptScheme owl:equivalentClass skos:Concept .
+<https://vocabs.dariah.eu/tadirah/academicPublishing> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept3810>,
+        <http://vocabularies.unesco.org/thesaurus/concept489>,
+        <http://vocabularies.unesco.org/thesaurus/concept6021> .
 
-skos:Concept owl:equivalentClass skos:Concept .
+<https://vocabs.dariah.eu/tadirah/archiving> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept2780>,
+        <http://vocabularies.unesco.org/thesaurus/concept468> .
+
+<https://vocabs.dariah.eu/tadirah/audioRecording> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept3354>,
+        <http://vocabularies.unesco.org/thesaurus/concept505>,
+        <http://vocabularies.unesco.org/thesaurus/concept5744>,
+        <http://vocabularies.unesco.org/thesaurus/concept9812> .
+
+<https://vocabs.dariah.eu/tadirah/cataloging> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept3799> .
+
+<https://vocabs.dariah.eu/tadirah/communicating> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept1541>,
+        <http://vocabularies.unesco.org/thesaurus/concept460>,
+        <http://vocabularies.unesco.org/thesaurus/concept463>,
+        <http://vocabularies.unesco.org/thesaurus/concept464>,
+        <http://vocabularies.unesco.org/thesaurus/concept482>,
+        <http://vocabularies.unesco.org/thesaurus/concept5735>,
+        <http://vocabularies.unesco.org/thesaurus/concept5738>,
+        <http://vocabularies.unesco.org/thesaurus/concept5769>,
+        <http://vocabularies.unesco.org/thesaurus/concept5775>,
+        <http://vocabularies.unesco.org/thesaurus/concept5806> .
+
+<https://vocabs.dariah.eu/tadirah/dataRecognition> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept3054> .
+
+<https://vocabs.dariah.eu/tadirah/digitalPublishing> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept3810>,
+        <http://vocabularies.unesco.org/thesaurus/concept489>,
+        <http://vocabularies.unesco.org/thesaurus/concept6021> .
+
+<https://vocabs.dariah.eu/tadirah/drawing> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept4716> .
+
+<https://vocabs.dariah.eu/tadirah/editing> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept4200> .
+
+<https://vocabs.dariah.eu/tadirah/encoding> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept5530> .
+
+<https://vocabs.dariah.eu/tadirah/informationMining> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept452> .
+
+<https://vocabs.dariah.eu/tadirah/informationRetrieval> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept452>,
+        <http://vocabularies.unesco.org/thesaurus/concept514> .
+
+<https://vocabs.dariah.eu/tadirah/mapping> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept3270> .
+
+<https://vocabs.dariah.eu/tadirah/opticalCharacterRecognition> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept4954> .
+
+<https://vocabs.dariah.eu/tadirah/patternRecognition> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept3054> .
+
+<https://vocabs.dariah.eu/tadirah/photographing> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept11166> .
+
+<https://vocabs.dariah.eu/tadirah/programming> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept521> .
+
+<https://vocabs.dariah.eu/tadirah/publishing> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept3810>,
+        <http://vocabularies.unesco.org/thesaurus/concept489>,
+        <http://vocabularies.unesco.org/thesaurus/concept6021> .
+
+<https://vocabs.dariah.eu/tadirah/recording> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept3354>,
+        <http://vocabularies.unesco.org/thesaurus/concept505>,
+        <http://vocabularies.unesco.org/thesaurus/concept5744>,
+        <http://vocabularies.unesco.org/thesaurus/concept9812> .
+
+<https://vocabs.dariah.eu/tadirah/searching> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept4479> .
+
+<https://vocabs.dariah.eu/tadirah/socialNetworking> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept17089> .
+
+<https://vocabs.dariah.eu/tadirah/translating> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept8357> .
+
+<https://vocabs.dariah.eu/tadirah/videoCapture> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept3354> .
+
+<https://vocabs.dariah.eu/tadirah/writing> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept5829> .
 

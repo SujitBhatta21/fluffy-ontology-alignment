@@ -1,7 +1,18 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-skos:ConceptScheme owl:equivalentClass skos:Concept .
+<https://vocabs.dariah.eu/tadirah/editing> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept4200> .
 
-skos:Concept owl:equivalentClass skos:Concept .
+<https://vocabs.dariah.eu/tadirah/encoding> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept5530> .
+
+<https://vocabs.dariah.eu/tadirah/informationMining> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept452> .
+
+<https://vocabs.dariah.eu/tadirah/informationRetrieval> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept452>,
+        <http://vocabularies.unesco.org/thesaurus/concept514> .
+
+<https://vocabs.dariah.eu/tadirah/patternRecognition> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept3054> .
+
+<https://vocabs.dariah.eu/tadirah/publishing> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept3810>,
+        <http://vocabularies.unesco.org/thesaurus/concept489> .
+
+<https://vocabs.dariah.eu/tadirah/writing> owl:sameAs <http://vocabularies.unesco.org/thesaurus/concept5829> .
 

@@ -1,5 +1,383 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-skos:Concept owl:equivalentClass skos:Concept .
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23194> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7103>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7124>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7129>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7139>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7148>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7184>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7195>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7196>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7201>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7211>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7215>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7221> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23195> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7103>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7124>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7129>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7139>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7184>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7196>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7201>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7204>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7205>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7215>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7221>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7226>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7236>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7237> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23196> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7102>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7103>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7124>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7129>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7139>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7184>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7196>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7201>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7215>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7221>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7236>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7275> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23218> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7197> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23225> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7094>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7172>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7238> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23226> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7094>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7172>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7238> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23243> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7099>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7146> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23244> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7104>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7127>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7128>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7189>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7222>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7250>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7255>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7259>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7268> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23247> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7104>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7111>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7127>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7128>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7189>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7222>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7255>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7259>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7268>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7270> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23253> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7180>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7261> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23256> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7130> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23260> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7105>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7187>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7189>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7239>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7265> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23269> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7111>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7189>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7239>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7243>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7266>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7268> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23270> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7243>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7256> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23271> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7140> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23272> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7243>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7266> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23273> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7118>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7147>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7247> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23274> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7118>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7194> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23276> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7118>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7147>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7247> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23277> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7118> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23278> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7149>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7183> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23279> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7149>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7183> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23280> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7149>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7183> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23281> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7188> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23282> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7188> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23283> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7188> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23293> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7099> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23297> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7099> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23298> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7099> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23299> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7099> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23300> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7099> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23301> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7099> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23302> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7099> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23314> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7085>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7086>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7114>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7135>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7150>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7171>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7200>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7219> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23315> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7207>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7211> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23316> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7207>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7221>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7226>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7236>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7237> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23317> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7103>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7167>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7173>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7201>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7207> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23319> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7264> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23320> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7119>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7271> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23476> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7098>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7100>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7148>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7166>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7204>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7205>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7229>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7230>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7275> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23477> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7098>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7100>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7148>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7166>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7204>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7205>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7229>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7230>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7275> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23478> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7098>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7100>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7148>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7166>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7205>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7229>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7230>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7275> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23495> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7094>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7172>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7238> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23498> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7085>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7086>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7114>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7135>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7150>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7171>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7200>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7219> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23502> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7098>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7100>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7148>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7166>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7204>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7205>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7229>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7230>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7275> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23503> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7123>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7179>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7249> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23509> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7099>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7146> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23510> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7099> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23511> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7099> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23512> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7099> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23514> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7085>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7086>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7114>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7135>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7150>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7171>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7200>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7219>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7220> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23515> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7098>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7100>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7148>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7166>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7205>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7229>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7230>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7275> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23516> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7123>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7138>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7153>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7155>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7179>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7187>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7225>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7264> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23518> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7094>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7172>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7238> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23522> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7096>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7119>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7123>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7179>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7209>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7224>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7227>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7235>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7264>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7271> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23525> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7149>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7183> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23527> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7099> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23528> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7099>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7146> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23529> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7099>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7146> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23530> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7085>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7086>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7114>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7135>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7150>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7171>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7200>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7219> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23531> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7207> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23532> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7123>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7179>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7187>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7209>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7224>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7264> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23535> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7098>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7100>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7148>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7166>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7205>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7230>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7275> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23536> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7087>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7119>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7120>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7123>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7153>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7176>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7179>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7187>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7225>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7264>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7271> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23541> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7099>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7146> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23542> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7208> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23544> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7188> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23545> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7145>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7178> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23546> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7103>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7129>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7139>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7173>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7184>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7201>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7211>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7215>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7221>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7236> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23552> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7092>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7104>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7128>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7189>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7222>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7255>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7259>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7263>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7268>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7270> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23553> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7111>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7122>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7132>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7142>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7192>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7214>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7223>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7263> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23558> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7118>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7147>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7194>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7247> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23559> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7123>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7179> .
+
+<https://vocabs.acdh.oeaw.ac.at/oeai-cultural-periods/concept23560> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7107>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7267> .
 

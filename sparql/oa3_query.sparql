@@ -1,0 +1,15 @@
+PREFIX sb:   <http://www.city.ac.uk/inm713-in3067/2026/sujit_bhatta/>
+PREFIX poke: <https://pokemonkg.org/ontology#>
+
+
+# This query finds CW1 AlternateForm individuals (sb) and discovers
+# which web.pokemon classes (poke) they fall under after reasoning.
+# Triple pattern 1: uses sb:AlternateForm (CW1 namespace)
+# Triple pattern 2: discovers the poke: class (web.pokemon namespace) via reasoning
+
+SELECT DISTINCT ?pokemon ?pokeClass WHERE {
+    ?pokemon rdf:type sb:AlternateForm .
+    ?pokemon rdf:type ?pokeClass .
+    FILTER(STRSTARTS(STR(?pokeClass), "https://pokemonkg.org/"))
+}
+ORDER BY ?pokemon

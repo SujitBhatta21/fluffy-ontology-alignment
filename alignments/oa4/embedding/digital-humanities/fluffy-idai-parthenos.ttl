@@ -1,5 +1,91 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-skos:Concept owl:equivalentClass skos:Concept .
+<http://thesauri.dainst.org/_0117de29> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7111>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7122>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7132>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7192>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7214>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7223>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7259>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7263> .
+
+<http://thesauri.dainst.org/_0530b8a9> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7123>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7179>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7187>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7209>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7224>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7264> .
+
+<http://thesauri.dainst.org/_2b089ca4> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7111>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7132>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7142>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7192>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7214>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7223> .
+
+<http://thesauri.dainst.org/_4184afc2> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7161>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7162>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7164>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7165> .
+
+<http://thesauri.dainst.org/_4b0d451a> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7107>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7267> .
+
+<http://thesauri.dainst.org/_4d1096fb> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7095>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7112>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7136>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7137>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7193>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7220> .
+
+<http://thesauri.dainst.org/_4d1bfe78> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7095>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7137>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7170>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7193>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7220> .
+
+<http://thesauri.dainst.org/_59a790d9> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7267> .
+
+<http://thesauri.dainst.org/_5d1ac0ba> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7161>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7162>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7164>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7165> .
+
+<http://thesauri.dainst.org/_8bca4bf1> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7085>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7086>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7114>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7135>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7150>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7171>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7200>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7219> .
+
+<http://thesauri.dainst.org/_a0be179c> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7107>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7267> .
+
+<http://thesauri.dainst.org/_c1210d5a> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7161> .
+
+<http://thesauri.dainst.org/_c2d1bd0c> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7098>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7100>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7148>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7166>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7205>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7229>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7230>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7275> .
+
+<http://thesauri.dainst.org/_cadb286c> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7161>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7162>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7164>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7165> .
+
+<http://thesauri.dainst.org/_eef15fc7> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7098>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7100>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7148>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7166>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7204>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7205>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7229>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7230>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7275> .
 

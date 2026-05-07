@@ -1,5 +1,38 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
-@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-skos:Concept owl:equivalentClass skos:Concept .
+<http://thesauri.dainst.org/_0117de29> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7192>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7263> .
+
+<http://thesauri.dainst.org/_0530b8a9> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7179> .
+
+<http://thesauri.dainst.org/_2b089ca4> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7142>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7214> .
+
+<http://thesauri.dainst.org/_4184afc2> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7161>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7162>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7164>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7165> .
+
+<http://thesauri.dainst.org/_4b0d451a> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7107> .
+
+<http://thesauri.dainst.org/_4d1096fb> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7136> .
+
+<http://thesauri.dainst.org/_4d1bfe78> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7170> .
+
+<http://thesauri.dainst.org/_5d1ac0ba> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7161>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7162>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7164>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7165> .
+
+<http://thesauri.dainst.org/_697dc279> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7118> .
+
+<http://thesauri.dainst.org/_8bca4bf1> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7171>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7219> .
+
+<http://thesauri.dainst.org/_a0be179c> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7107> .
+
+<http://thesauri.dainst.org/_cadb286c> owl:sameAs <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7161>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7162>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7164>,
+        <https://isl.ics.forth.gr/parthenos_vocabularies/Concept/7165> .
 
