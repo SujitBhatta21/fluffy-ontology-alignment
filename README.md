@@ -67,6 +67,11 @@ Fluffy is an ontology alignment system that combines **lexical** and **embedding
 
 ### Prerequisites
 
+Make sure to use python=3.11 or python=3.10 if using conda for creating virtual env.
+```bash
+conda create --name <env_name> ipykernel python=3.11
+```
+
 ```bash
 pip install -r requirements.txt
 ```
