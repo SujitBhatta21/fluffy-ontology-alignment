@@ -6,7 +6,7 @@
 | ----------------- | ------------ |
 | **System Name**   | Fluffy       |
 | **Author**     | Sujit Bhatta |
-| **Student ID** | 230016132    |
+| **Student ID** | N/A    |
 
 ---
 
