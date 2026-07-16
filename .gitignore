@@ -21,7 +21,6 @@ venv.bak/
 
 # Not pushing the OAEI dataset to github because it's too large.
 OAEI-INM713-IN3067/
-OAEI-INM713-IN3067.zip
 
 
 .DS_Store
